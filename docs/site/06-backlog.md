@@ -56,3 +56,12 @@ aplicabilidade comprovada.
 Plano da frente: `plans/005-primeiro-lead-e-cliente.md`. Definições pendentes:
 `13-definicoes-necessarias.md`. Abrir cards adicionais somente quando a execução real
 justificar.
+
+## T026 — P0: oferta comercial por utilização (10/12/2026)
+
+**Estado: planejada; decisão de negócio aprovada pelo fundador, implementação e publicação pendentes.** Repriorizar a frente de conversão; preserva histórico de T020/T024/T025. Responsáveis: produto, UX, implementação e QA. Dependência: contrato e prontidão de faturamento em [bot_luluzinha](https://github.com/Techwayteam/bot_luluzinha). Não anunciar a oferta como já vigente antes de confirmação.
+
+- [ ] Atualizar home, página de atendimento/agendamentos, preços, CTAs, FAQ, Early Access e demais textos comerciais conflitantes: R$ 50/mês por conexão WhatsApp + R$ 0,90 por atendimento privado (um contato por dia civil; mensagens ilimitadas dentro do dia) + R$ 0,50 por agendamento efetivamente criado pelo agente no privado. LLM incluso no preço, fatura no fim do mês, sem planos por funcionário ou franquia de mensagens. Administrativo, lembretes e notificações existentes inclusos, sem custo extra; rotinas de backend não geram atendimento faturável por si só. Não anunciar módulos futuros como disponíveis.
+- [ ] Evoluir calculadora existente para estimativa da fatura: conexões, atendimentos mensais, agendamentos realizados; fórmula 50 × conexões + 0,90 × atendimentos + 0,50 × agendamentos. Exibir discriminação e total. Exemplo ilustrativo: uma conexão, 200 atendimentos e 50 agendamentos = R$ 255/mês; não confundir atendimento com mensagem nem agendamento com receita garantida.
+- [ ] Revisar posicionamento e linguagem de oferta: tecnologia acessível à pequena empresa, paga pelo uso e pela resolução; explicar virada diária, inclusões e diferença entre agendamento e atendimento. Evitar “sem mensalidade” (há R$ 50 fixos) e “tudo por menos de um real” sem ressalva de conexão/resolução. Revisar blog, landing, metadados/SEO/GEO, termos e CTAs pertinentes; preservar URLs e origem do lead. Alinhar discurso com Tech comercial e Instagram.
+- [ ] Preparar prévia; validar copy, fórmula e casos de zero/alto volume, mobile, acessibilidade, links e type-check/build; publicar somente com oferta operacional confirmada e autorização. Verificar Pages e URLs reais após publicação.
