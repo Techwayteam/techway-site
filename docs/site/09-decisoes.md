@@ -45,4 +45,6 @@
 
 | D037 | 24/11/2026 | GEO focado em conteúdo próprio, visível e verificável — sem hacks ou promessa de ranking | Pedido explícito do fundador para preparar GEO antes do deploy, com revisão e autorização de produção posteriores. Criar uma página canônica de serviço com respostas reais e links internos, schema Service fiel ao conteúdo, sitemap e QA SSR/móvel, mantendo o escopo de agendamento e limites operacionais. Não usar llms.txt como pré-requisito (Google não o usa), não fabricar NAP/rating/FAQPage, nem instalar analytics ou alterar bot. Ver evidência 2026-11-24-GEO.md e fontes oficiais. |
 
+| D038 | 31/12/2026 | Retirar o Early Access como programa comercial separado e posicionar a Techway como parceira estratégica para o crescimento da empresa | Decisão do fundador em 31/12. Substitui o enquadramento do programa em D023/D031, preservando a implantação sob medida e evolução conforme necessidades reais, D034. Não presume revogação de condições já contratadas nem autoriza anunciar consultoria mensal, isenção, prazo, faturamento ativo ou novo preço de implantação sem definição. A copy e a publicação da oferta atualizada serão validadas em T026. |
+
 Ao mudar uma decisão, registrar motivo, evidência e impacto nas tarefas. Não apagar histórico nem transformar sugestão operacional em decisão do usuário.
