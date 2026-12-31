@@ -34,7 +34,10 @@ async function verifyPublicSite() {
     read('/logo_techway_semslogan_transparent.png'),
   ]);
 
-  assert(home.data.includes('atende e agenda pelo WhatsApp.'), 'Home antiga ou oferta indisponível');
+  assert(home.data.includes('Seu atendimento acompanha') && home.data.includes('o crescimento do seu negócio.'), 'Título atual da home ausente');
+  assert(home.data.includes('Seu gestor de atendimento.') && home.data.includes('A cara do seu negócio.'), 'Papéis do atendente e Tech ausentes');
+  assert(!home.data.includes('Early Access'), 'Programa antigo ainda publicado');
+  assert(!home.data.includes('Follow-up automático não integra a oferta atual'), 'FAQ antiga de follow-up ainda publicada');
   assert(home.data.includes('href="/atendimento-agendamentos-whatsapp"'), 'Home sem link da solução');
   assert(home.data.includes('Atendimento e agendamentos pelo WhatsApp | Techway'), 'Título antigo em produção');
   assert(home.data.includes('"@type":"Organization"'), 'Organization JSON-LD ausente no HTML');
@@ -43,7 +46,9 @@ async function verifyPublicSite() {
 
   assert(service.data.includes('Como funciona um agendamento pelo WhatsApp?'), 'Conteúdo comercial ausente');
   assert(service.data.includes('O que é o funcionário digital da Techway?'), 'Perguntas frequentes não exportadas');
-  assert(service.data.includes('Seu atendente pode retomar conversas em momentos configurados'), 'Limite da oferta ausente');
+  assert(service.data.includes('Seu atendente pode retomar conversas em momentos configurados'), 'Retomada de conversas não descrita');
+  assert(service.data.includes('Seu gestor de atendimento.') && service.data.includes('A cara do seu negócio.'), 'Papéis ausentes na página de serviço');
+  assert(!service.data.includes('Follow-up automático não integra a oferta atual'), 'FAQ antiga no serviço');
   assert(service.data.includes('"@type":"Service"'), 'Service JSON-LD ausente no HTML');
   assert(service.data.includes('rel="canonical" href="https://techway.one/atendimento-agendamentos-whatsapp"'),
     'Canonical da solução divergente');
@@ -74,7 +79,7 @@ async function verifyPublicSite() {
     status: 'passed', origin,
     checked: [home.url, service.url, sitemap.url, robots.url, blog.url, logo.url, ...articles.map(a => a.url)],
     sitemapUrls: locs.length,
-    publicOffer: 'atendimento + agendamentos',
+    publicOffer: 'atendimento personalizado + agendamentos + retomada + Tech gestor',
     structuredData: ['Organization', 'WebSite', 'Service'],
     oaiUserAgentHttp: 200,
     notes: 'HTTP externo validado; não comprova Search Console, indexação, IP do crawler ou citação em respostas de IA.',
