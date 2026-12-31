@@ -1,5 +1,12 @@
 # Progresso
 
+## Revisão visual da hero — 31/12/2026 (prévia, aguardando aceite)
+
+Frente isolada `feature/hero-identidade-20261231`, sobre a produção `e01f0ab`. Ilustração vetorial estática com a mensagem da cliente, o atendente, um horário agendado e a notificação do Tech. A cena é identificada como ilustrativa; usa os avatares oficiais já existentes e não consulta agenda nem dispara mensagem. Copy, oferta, CTAs, AgentRoles e demais seções permanecem inalterados. Nenhum novo pacote ou asset raster foi necessário.
+
+Verificação local: type-check, build (21 páginas estáticas), SEO (18 páginas, 12 artigos, 16 URLs de sitemap), atribuição (52 CTAs), validação de copy e visual passaram. Prévia desktop e mobile entregue para validação visual. Aguardando aceite antes de merge/publicação.
+
+
 **Refinamento T026 (31/12, segunda prévia):** componente AgentRoles usado na home/serviço; dois blocos e quatro personagens existentes, distinguindo Luluzinha em operação de Bento/Clara ilustrativos. Tech atual otimizado. Ajustados estilos antigos de grade que interferiam nos retratos. Build, type-check, copy, SEO (18 páginas/16 URLs) e 52 CTAs aprovados; Chromium home e serviço a 1440, 390 e 360 px sem erros de JS/overflow, conferidos dois blocos e rótulos ilustrativos. Capturas da versão real no chat; aguarda revisão visual. Nenhuma publicação.
 
 ## T026 — atualização da oferta, 31/12/2026 (prévia em revisão)

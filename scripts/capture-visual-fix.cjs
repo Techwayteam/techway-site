@@ -16,9 +16,19 @@ async function main(){
     await page.goto(base+item.url,{waitUntil:'domcontentloaded'});
     await page.evaluate(()=>document.fonts.ready);
     if(item.name==='home'){
-      const imgs=page.locator('#hero .tw-human, #hero .tw-bot');
-      assert.equal(await imgs.count(),2);
-      await page.waitForFunction(()=>[...document.querySelectorAll('#hero .tw-human, #hero .tw-bot')].every(x=>x.complete&&x.naturalWidth>0));
+      const stage=page.locator('#hero .tw-hero-stage');
+      await stage.waitFor();
+      assert.equal(await stage.locator('svg image').count(),2);
+      for(const image of await stage.locator('svg image').all()){
+        const href=await image.getAttribute('href');
+        assert(href?.startsWith('/illustrations/agentes/'),'Avatar da hero inválido');
+        const asset=await page.request.get(base+href);
+        assert(asset.ok(),'Avatar da hero não carregado: '+href);
+      }
+      assert.equal(await stage.getAttribute('role'),'img','Hero precisa de descrição acessível');
+      assert.equal(await stage.getByText('CENA ILUSTRATIVA',{exact:true}).count(),1);
+      const rect=await stage.boundingBox();
+      assert(rect&&rect.x>=-1&&rect.x+rect.width<=viewport.width+1,'Hero vetorial fora do viewport');
     }
     const metrics=await page.evaluate(()=>{
       const a=document.querySelector('article > header');

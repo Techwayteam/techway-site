@@ -4,6 +4,7 @@ import Head from "next/head"
 import { ArrowRight, CalendarClock, Check, MessageCircle, UserRound } from "lucide-react"
 import Footer from "../components/Footer"
 import AgentRoles from "../components/AgentRoles"
+import HeroScene from "../components/HeroScene"
 import Header from "../components/Header"
 import Testimonials from "../components/Testimonials"
 import WhatsAppLink from "../components/WhatsAppLink"
@@ -106,20 +107,7 @@ const LandingConversao: React.FC = () => {
                 <span><b aria-hidden="true">✓</b> Evolui junto com seu negócio</span>
               </div>
             </div>
-            <div className="tw-hero-art" aria-label="Ilustração de uma empreendedora e um funcionário digital">
-              <div className="tw-art-orb" aria-hidden="true" />
-              <div className="tw-art-ring" aria-hidden="true" />
-              <img src="/illustrations/techway-empreendedora-hq.webp" alt="Empreendedora ilustrada em 3D usando um celular" className="tw-human" width={910} height={1236} loading="eager" decoding="async" />
-              <img src="/illustrations/techway-assistente-hq.webp" alt="Mascote ilustrado em 3D representando a assistente digital" className="tw-bot" width={430} height={440} loading="eager" decoding="async" />
-              <div className="tw-chat tw-chat-question" aria-hidden="true">
-                <span className="tw-chat-bubble-icon">✦</span> Oi! Posso agendar um horário?
-              </div>
-              <div className="tw-chat tw-chat-answer" aria-hidden="true">
-                <span className="tw-chat-bubble-icon">✦</span>
-                <span>Claro! Vamos ver um horário que funcione para você. <small>✓✓</small></span>
-              </div>
-              <p className="tw-art-note"><span aria-hidden="true" /> Seu atendimento em boas mãos</p>
-            </div>
+            <HeroScene />
           </div>
           <div className="tw-hero-foot mx-auto max-w-6xl px-4">
             <span aria-hidden="true">✧</span> Mais tempo para o que importa.
