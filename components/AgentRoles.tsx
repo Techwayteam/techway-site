@@ -60,7 +60,7 @@ export default function AgentRoles() {
                     {person.example ? (
                       <div role="img" aria-label={`Retrato ilustrativo de ${person.name}`} className="h-full w-full bg-no-repeat" style={{ backgroundImage: `url(${person.image})`, backgroundSize: "244% auto", backgroundPosition: "13% 56%" }} />
                     ) : (
-                      <img src={person.image} alt="Retrato oficial da Luluzinha" width={763} height={760} loading="lazy" className="h-full w-full object-cover" />
+                      <img src={person.image} alt="Retrato oficial da Luluzinha" width={700} height={700} loading="lazy" className="h-full w-full object-cover" />
                     )}
                   </div>
                   <figcaption className="mt-3 text-center">

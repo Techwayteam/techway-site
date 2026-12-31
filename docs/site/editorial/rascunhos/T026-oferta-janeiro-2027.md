@@ -19,7 +19,7 @@ Revisar os três cards atuais de limites e as seções repetidas para representa
 
 ## Refinamento da apresentação: duas funções (31/12/2026)
 Direção do fundador: apresentar primeiro **Seu atendente**, personalizado para o negócio e cliente final; depois **Tech**, gestor de atendimento que fala com o empresário. Os dois trabalham com os dados da mesma empresa, respeitando regras e permissões. Separar funções e personificar em dois blocos, não tratar quatro personagens como quatro módulos. Luluzinha é exemplo em operação; Bento (gastronomia) e Clara (saúde e bem-estar) são identidades ilustrativas, não clientes, casos ou promessas de integração. Tech é o personagem oficial mais recente.
-- Retrato Luluzinha: bot_luluzinha main, data/Luluzinha/midia/luluzinha_avatar.jpg.
+- Retrato Luluzinha: Supabase produção, bucket midias, objeto luluzinha/atendente_acenando.png, atualizado em 31/12/2026. Original SHA256 e2f17dd497b2c93fd372d78da35c44e891d4a46b37e3d28fc93c7b6c7df61a6b; cópia otimizada JPEG 700 px, mesma aparência, sem redesenho. Substitui a versão antiga do Git por solicitação do fundador.
 - Retrato Tech: bot_luluzinha main, data/Tech/midia/atendente_acenando.png, otimizado para WebP 700 px.
 - Bento e Clara: agent-skills main, skills/ig-brand-techway/references/posts/05-bento-personagem.webp e 06-clara-personagem.webp. Usar apenas a região do retrato no layout, sem reutilizar alegações do post antigo.
 Prévia com dois papéis em home e serviço, aguardando avaliação visual. Não publicar sem autorização.
