@@ -3,6 +3,7 @@ import Link from "next/link"
 import Head from "next/head"
 import { ArrowRight, CalendarClock, Check, MessageCircle, UserRound } from "lucide-react"
 import Footer from "../components/Footer"
+import AgentRoles from "../components/AgentRoles"
 import Header from "../components/Header"
 import Testimonials from "../components/Testimonials"
 import WhatsAppLink from "../components/WhatsAppLink"
@@ -143,39 +144,7 @@ const LandingConversao: React.FC = () => {
               </p>
             </div>
 
-            <div className="mt-12 grid gap-6 md:grid-cols-2">
-              {[
-                {
-                  title: "Respostas com os dados da sua empresa",
-                  text: "Horários, endereço, serviços e dúvidas frequentes são respondidos com base nas informações aprovadas pelo seu negócio.",
-                },
-                {
-                  title: "Pedidos organizados para sua equipe",
-                  text: "O funcionário digital coleta as primeiras informações e mantém o contexto para que a conversa não recomece do zero.",
-                },
-                {
-                  title: "Agendamentos pelo WhatsApp",
-                  text: "Consulta disponibilidade, marca, remarca e cancela horários conforme as regras do negócio. Confirmações e lembretes podem ser habilitados na implantação.",
-                },
-                {
-                  title: "Retomada de conversas",
-                  text: "Retoma atendimentos e orçamentos em momentos configurados, quando faz sentido para a conversa, sem interromper o atendimento humano.",
-                },
-                {
-                  title: "Gestão pelo WhatsApp",
-                  text: "Enquanto seu atendente personalizado conversa com os clientes, você fala com o Tech para consultar informações, gerenciar a agenda e receber resumos da operação, conforme a configuração.",
-                },
-                {
-                  title: "Você assume quando precisa",
-                  text: "Você pode continuar a conversa quando quiser. Exceções e decisões importantes seguem para uma pessoa, com o contexto do atendimento.",
-                },
-              ].map((item) => (
-                <article key={item.title} className="rounded-2xl border border-gray-200 bg-white p-7 shadow-sm">
-                  <h3 className="text-xl font-bold text-gray-950">{item.title}</h3>
-                  <p className="mt-3 leading-relaxed text-gray-600">{item.text}</p>
-                </article>
-              ))}
-            </div>
+            <AgentRoles />
             <Link
               href="/atendimento-agendamentos-whatsapp"
               className="mt-8 inline-flex items-center gap-2 rounded-xl border border-blue-200 bg-white px-5 py-3 font-bold text-blue-800 transition hover:border-blue-400 hover:bg-blue-50"

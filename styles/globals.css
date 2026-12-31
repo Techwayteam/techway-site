@@ -90,11 +90,7 @@ body {
 .tw-revamp #solucoes{background:#fff;padding-top:108px;padding-bottom:112px}
 .tw-revamp #solucoes h2,.tw-revamp #exemplo h2,.tw-revamp #como-funciona h2,.tw-revamp #limites h2,.tw-revamp #depoimentos h2,.tw-revamp #faq h2{color:var(--tw-navy);font-size:clamp(32px,3.6vw,46px);letter-spacing:-1.5px;line-height:1.18;font-weight:800}
 .tw-revamp #solucoes .uppercase,.tw-revamp #exemplo .uppercase,.tw-revamp #como-funciona .uppercase,.tw-revamp #limites .uppercase,.tw-revamp #depoimentos .uppercase,.tw-revamp #early-access .uppercase,.tw-revamp #faq .uppercase{color:var(--tw-blue);letter-spacing:.13em;font-size:11px}
-.tw-revamp #solucoes article{border-radius:20px;border-color:var(--tw-stroke);padding:28px;box-shadow:0 5px 17px rgba(24,70,155,.025);background:white}
-.tw-revamp #solucoes .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:19px}
-.tw-revamp #solucoes article:hover{transform:translateY(-3px);box-shadow:0 14px 26px rgba(20,72,152,.065)}
-.tw-revamp #solucoes article h3{color:var(--tw-navy)}
-.tw-revamp #solucoes p,.tw-revamp #exemplo p,.tw-revamp #limites p,.tw-revamp #faq p{color:var(--tw-muted)}
+.tw-revamp #exemplo p,.tw-revamp #limites p,.tw-revamp #faq p{color:var(--tw-muted)}
 .tw-revamp #exemplo{background:linear-gradient(117deg,#f4f7ff,#edf3ff);padding:105px 0}
 .tw-revamp #exemplo>div{max-width:1180px}
 .tw-revamp #exemplo .rounded-3xl{border-radius:30px;background:#eaf0fc;border-color:#e2eafa;box-shadow:none;position:relative}
@@ -186,7 +182,6 @@ body {
   .tw-hero-foot i{display:none}
   .tw-revamp #solucoes,.tw-revamp #exemplo,.tw-revamp #como-funciona,.tw-revamp #limites,.tw-revamp #depoimentos,.tw-vision{padding:72px 0}
   .tw-revamp #solucoes h2,.tw-revamp #exemplo h2,.tw-revamp #como-funciona h2,.tw-revamp #limites h2,.tw-revamp #depoimentos h2,.tw-vision h2{font-size:33px;letter-spacing:-1px}
-  .tw-revamp #solucoes .grid{grid-template-columns:1fr}
   .tw-revamp #como-funciona li{padding:23px}
   .tw-revamp #early-access{padding:50px 0}
   .tw-revamp #faq{padding:30px 0 75px}

@@ -17,6 +17,13 @@ CTA: **Quero melhorar meu atendimento**. Não prometer resultado garantido, disp
 
 Revisar os três cards atuais de limites e as seções repetidas para representar essas capacidades de forma enxuta. Verificar disponibilidade comercial/configuração de cada item no produto atual antes da versão final. Não confundir memória contextual com memória irrestrita.
 
+## Refinamento da apresentação: duas funções (31/12/2026)
+Direção do fundador: apresentar primeiro **Seu atendente**, personalizado para o negócio e cliente final; depois **Tech**, gestor de atendimento que fala com o empresário. Os dois trabalham com os dados da mesma empresa, respeitando regras e permissões. Separar funções e personificar em dois blocos, não tratar quatro personagens como quatro módulos. Luluzinha é exemplo em operação; Bento (gastronomia) e Clara (saúde e bem-estar) são identidades ilustrativas, não clientes, casos ou promessas de integração. Tech é o personagem oficial mais recente.
+- Retrato Luluzinha: bot_luluzinha main, data/Luluzinha/midia/luluzinha_avatar.jpg.
+- Retrato Tech: bot_luluzinha main, data/Tech/midia/atendente_acenando.png, otimizado para WebP 700 px.
+- Bento e Clara: agent-skills main, skills/ig-brand-techway/references/posts/05-bento-personagem.webp e 06-clara-personagem.webp. Usar apenas a região do retrato no layout, sem reutilizar alegações do post antigo.
+Prévia com dois papéis em home e serviço, aguardando avaliação visual. Não publicar sem autorização.
+
 ## Substituição editorial do Early Access
 **Parceria estratégica** (rótulo)
 **Seu negócio cresce. A Techway cresce junto com você.** (título candidato)

@@ -41,7 +41,7 @@ assert(!readable.includes('Agendamentos estão em desenvolvimento'), 'Oferta ant
 assert(!readable.includes('O agendamento autônomo pelos clientes ainda não está liberado como oferta padrão'), 'Oferta aprovada não pode ser descrita como indisponível');
 assert(!readable.includes('Early Access'), 'Programa antigo não deve aparecer na oferta');
 assert(!readable.includes('Follow-up automático não integra a oferta atual'), 'FAQ não pode contradizer a oferta atual');
-assert(readable.includes('Retomada de conversas') && readable.includes('Gestão pelo WhatsApp'), 'Capacidades atuais ausentes');
+assert(readable.includes('Retoma conversas') && readable.includes('Seu gestor de atendimento.') && readable.includes('Exemplo ilustrativo') && readable.includes('Duas funções. Os mesmos dados da empresa.'), 'Capacidades atuais ausentes');
 assert(!readable.includes('Já faz agendamentos e follow-up?'), 'FAQ antiga não pode voltar');
 assert(!readable.includes('Atendimento da Empresa Exemplo'), 'Card antigo de chat estático não pode voltar');
 assert(!readable.includes('Outros funcionários digitais fazem parte da nossa visão de futuro'), 'Promessa genérica de módulos futuros não pode voltar');

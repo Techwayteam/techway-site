@@ -1,6 +1,7 @@
 import Link from "next/link"
-import { ArrowRight, CalendarCheck2, CheckCircle2, ClipboardList, MessageCircle, UserRoundCheck } from "lucide-react"
+import { ArrowRight, CalendarCheck2, CheckCircle2, MessageCircle, UserRoundCheck } from "lucide-react"
 import Footer from "../components/Footer"
+import AgentRoles from "../components/AgentRoles"
 import Header from "../components/Header"
 import Seo from "../components/Seo"
 import WhatsAppLink from "../components/WhatsAppLink"
@@ -140,40 +141,7 @@ export default function AtendimentoEAgendamentos() {
               Não é uma lista de recursos futuros. Estes são os serviços que a Techway já oferece,
               com uma implantação ajustada à rotina de cada negócio.
             </p>
-            <div className="mt-9 grid gap-5 md:grid-cols-3">
-              <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-                <MessageCircle className="h-7 w-7 text-blue-700" aria-hidden="true" />
-                <h3 className="mt-4 text-xl font-bold text-[#102047]">Atendimento com contexto</h3>
-                <p className="mt-3 leading-relaxed text-slate-700">
-                  Dúvidas sobre serviços, horários e informações do negócio; coleta inicial e continuidade
-                  de conversas dentro do escopo configurado.
-                </p>
-              </article>
-              <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-                <CalendarCheck2 className="h-7 w-7 text-blue-700" aria-hidden="true" />
-                <h3 className="mt-4 text-xl font-bold text-[#102047]">Agendamentos</h3>
-                <p className="mt-3 leading-relaxed text-slate-700">
-                  Consulta disponibilidade, marca, remarca e cancela conforme as regras. Confirmações e lembretes podem ser habilitados após preparação e testes.
-                </p>
-              </article>
-              <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-                <ClipboardList className="h-7 w-7 text-blue-700" aria-hidden="true" />
-                <h3 className="mt-4 text-xl font-bold text-[#102047]">Apoio à equipe</h3>
-                <p className="mt-3 leading-relaxed text-slate-700">
-                  Você pode assumir a conversa quando precisar. Exceções e decisões importantes são encaminhadas com contexto.
-                </p>
-              </article>
-              <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-                <MessageCircle className="h-7 w-7 text-blue-700" aria-hidden="true" />
-                <h3 className="mt-4 text-xl font-bold text-[#102047]">Retomada de conversas</h3>
-                <p className="mt-3 leading-relaxed text-slate-700">Quando faz sentido, retoma atendimentos em momentos configurados e respeita a continuidade humana.</p>
-              </article>
-              <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-                <ClipboardList className="h-7 w-7 text-blue-700" aria-hidden="true" />
-                <h3 className="mt-4 text-xl font-bold text-[#102047]">Gestão com o Tech</h3>
-                <p className="mt-3 leading-relaxed text-slate-700">Seus clientes falam com seu atendente personalizado. Você fala com o Tech para consultar informações, gerenciar a agenda e acompanhar resumos, conforme a configuração.</p>
-              </article>
-            </div>
+            <AgentRoles />
           </div>
         </section>
 
