@@ -53,11 +53,13 @@ for (const id of ['hero', 'solucoes', 'exemplo', 'como-funciona', 'limites', 'ea
 }
 assert(readable.indexOf('O atendimento é só o começo.') < readable.indexOf('Seu negócio tem planos. Vamos abrir espaço para eles?'),
   'A visão deve anteceder o convite comercial final');
-for (const name of ['techway-empreendedora-hq.webp', 'techway-assistente-hq.webp']) {
-  const file = path.resolve(__dirname, '../out/illustrations', name);
-  assert(fs.existsSync(file), 'Imagem 3D ausente no export: ' + name);
+for (const name of ['luluzinha.jpg', 'tech.webp']) {
+  const file = path.resolve(__dirname, '../out/illustrations/agentes', name);
+  assert(fs.existsSync(file), 'Avatar oficial ausente no export: ' + name);
   const bytes = fs.readFileSync(file);
-  assert(bytes.length > 1000 && bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.toString('ascii', 8, 12) === 'WEBP',
-    'Imagem 3D ausente ou corrompida: ' + name);
+  assert(bytes.length > 1000 && (name.endsWith('.jpg')
+    ? bytes[0] === 255 && bytes[1] === 216
+    : bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.toString('ascii', 8, 12) === 'WEBP'),
+    'Avatar ausente ou corrompido: ' + name);
 }
 console.log('Copy comercial aprovada: atendimento/agendamento, demo animada ilustrativa, crescimento conjunto, CTA e âncoras.');
