@@ -67,7 +67,7 @@ for (const post of blogPosts) {
   assert.equal(destination.searchParams.size, 1, `Parâmetros extras no CTA de ${post.slug}`);
   assert.equal(
     destination.hash,
-    post.slug === 'atendimento-ia-alem-respostas-automaticas' ? '#exemplo' : '#solucoes',
+    post.slug === 'atendimento-ia-alem-respostas-automaticas' ? '#exemplo' : post.slug === 'modelo-de-preco-techway' ? '#precos' : '#solucoes',
     `Âncora divergente em ${post.slug}`,
   );
 
