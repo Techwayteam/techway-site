@@ -21,6 +21,7 @@ const ALLOWED_BLOG_ORIGINS = new Set([
   'blog/como-evitar-conflitos-agendamento',
   'blog/quanto-custa-automatizar-atendimento',
   'blog/calculadora-retorno-automacao',
+  'blog/modelo-de-preco-techway',
 ])
 
 const normalizeContactCode = (value: string): string =>

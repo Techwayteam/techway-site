@@ -1,5 +1,12 @@
 # Progresso
 
+## Modelo comercial e simulador — 31/12/2026 (prévia, aguardando aceite)
+
+Frente isolada `feature/modelo-comercial-site-20261231` sobre a main `47c44c0`, D040. Seção `#precos` compartilhada na home (após depoimentos e parceria, antes de FAQ) e página de serviço, com modelo atual por conexão, atendimento qualificado e nova reserva, implantação R$ 0 nas condições atuais e cenários mensais ilustrativos de R$ 100/155/260. FAQs compatíveis. Componente de cálculo em centavos, simulador de investimento/ROI com dados apenas locais e novo artigo `modelo-de-preco-techway` (CTA atribuído, sitemap e links internos); artigo educativo `quanto-custa-automatizar-atendimento` mantido byte a byte no JSON. Não implica faturamento ativo, não muda bot, prompts, dados, regras, heroes ou CTAs existentes.
+
+Validação local: type-check, build (22 páginas estáticas), SEO (19 páginas verificadas, 13 artigos, 17 URLs de sitemap), 56 CTAs atribuídos, guardas de copy e visual. Chromium em 1440, 390 e 360 px, sem overflow/erros JS, preços dos três exemplos, múltiplas conexões, campos inválidos, zero atendimentos/reservas e restauração verificados. Prévia desktop/mobile para aprovação, sem merge ou deploy.
+
+
 ## Revisão visual da hero — 31/12/2026 (prévia, aguardando aceite)
 
 Frente isolada `feature/hero-identidade-20261231`, sobre a produção `e01f0ab`. Ilustração vetorial estática com a mensagem da cliente, o atendente, um horário agendado e a notificação do Tech. A cena é identificada como ilustrativa; usa os avatares oficiais já existentes e não consulta agenda nem dispara mensagem. Copy, oferta, CTAs, AgentRoles e demais seções permanecem inalterados. Nenhum novo pacote ou asset raster foi necessário.

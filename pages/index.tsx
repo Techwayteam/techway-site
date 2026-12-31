@@ -5,6 +5,8 @@ import { ArrowRight, CalendarClock, Check, MessageCircle, UserRound } from "luci
 import Footer from "../components/Footer"
 import AgentRoles from "../components/AgentRoles"
 import HeroScene from "../components/HeroScene"
+import PricingSection from "../components/PricingSection"
+import { pricingFAQ } from "../lib/pricing"
 import Header from "../components/Header"
 import Testimonials from "../components/Testimonials"
 import WhatsAppLink from "../components/WhatsAppLink"
@@ -290,7 +292,7 @@ const LandingConversao: React.FC = () => {
               </ul>
               <p className="mt-7 text-sm leading-relaxed text-gray-500">
                 Ideias e sugestões não são promessas de desenvolvimento. Escopo, viabilidade,
-                integrações, valores e prazos são avaliados e definidos em cada proposta.
+                novas integrações e prazos são avaliados conforme o escopo da empresa.
               </p>
               <WhatsAppLink
                 message="Olá! Quero entender como a Techway pode ajudar meu negócio a crescer."
@@ -304,6 +306,8 @@ const LandingConversao: React.FC = () => {
             </div>
           </div>
         </section>
+
+        <PricingSection page={contactPage} />
 
         <section id="faq" className="tw-faq scroll-mt-24 bg-white py-20 md:py-24">
           <div className="mx-auto max-w-4xl px-4">
@@ -333,7 +337,7 @@ const LandingConversao: React.FC = () => {
                 },
                 {
                   question: "Quanto custa?",
-                  answer: "A proposta é definida depois de entendermos a primeira tarefa, os limites, a implantação e possíveis integrações. Os valores e as condições são combinados na proposta.",
+                  answer: pricingFAQ,
                 },
               ].map((item) => (
                 <details key={item.question} className="group py-5">

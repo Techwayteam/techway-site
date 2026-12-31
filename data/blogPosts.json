@@ -2086,9 +2086,9 @@
   {
     "slug": "calculadora-retorno-automacao",
     "title": "Calculadora de retorno da automação de atendimento",
-    "subtitle": "Simule horas liberadas, valor do tempo, custo total, retorno e prazo de recuperação da implantação com seus próprios números.",
+    "subtitle": "Simule o investimento mensal no modelo da Techway e estime as horas liberadas e o retorno econômico da automação.",
     "seoTitle": "Calculadora de retorno da automação | Techway",
-    "metaDescription": "Simule o retorno da automação de atendimento: horas liberadas, valor do tempo, custos, ROI em 12 meses e recuperação da implantação.",
+    "metaDescription": "Calcule o investimento da Techway por WhatsApp, atendimentos e novas reservas. Estime horas liberadas e retorno econômico em 12 meses.",
     "author": "Equipe TECHWAY",
     "date": "2026-11-25",
     "layout": "editorial",
@@ -2101,7 +2101,7 @@
       "introductionBlocks": [
         {
           "type": "paragraph",
-          "text": "Quanto retorno uma automação de atendimento pode gerar? Calcule primeiro as horas líquidas poupadas e o valor desse tempo, depois desconte os custos. Esta calculadora estima o benefício econômico em um horizonte de 12 meses e ajuda a comparar cenários antes de decidir."
+          "text": "Quanto tempo a automação pode devolver à sua rotina? Primeiro, estime o investimento mensal usando o modelo comercial atual da Techway. Depois, calcule o valor econômico das horas que você pode liberar, descontando o custo da solução."
         }
       ],
       "sections": [
@@ -2111,14 +2111,14 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Os valores iniciais são fictícios e editáveis. Use conversas por mês, porcentagem efetivamente resolvida com economia de trabalho humano, minutos líquidos poupados por conversa, valor da hora e custos completos. Os dados ficam no navegador; a calculadora não envia suas informações à Techway."
+              "text": "Use a quantidade de conexões de WhatsApp, atendimentos qualificados no mês e novas reservas efetivadas pelo atendente de IA. A implantação não tem custo nas condições comerciais atuais. Uma mesma pessoa atendida em dias diferentes pode contar em cada dia qualificado; várias mensagens no mesmo dia não são vários atendimentos."
             },
             {
               "type": "roi-calculator"
             },
             {
               "type": "paragraph",
-              "text": "O resultado é uma estimativa do valor econômico do tempo, não promessa de lucro ou economia financeira efetiva. Não considera vendas recuperadas, impostos, variação de volume ou desconto de fluxos futuros."
+              "text": "A estimativa mostra o valor econômico do tempo, não faturamento ou lucro garantidos. Dados ficam no navegador. Não considera vendas recuperadas, impostos, outros custos de operação, variação mensal ou desconto de fluxos futuros."
             }
           ]
         },
@@ -2128,11 +2128,11 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Cronometre uma amostra de conversas representativas antes e depois da implantação. Desconte o tempo de revisão e retrabalho que continua necessário. Se um atendimento manual levava cinco minutos e a automação ainda exige um minuto de conferência, use quatro minutos líquidos poupados."
+              "text": "Cronometre uma amostra de atendimentos representativos antes e depois da implantação. Desconte o tempo de revisão e retrabalho que continua necessário. Se um atendimento manual levava sete minutos e a IA ainda exige um minuto de conferência, use seis minutos líquidos poupados."
             },
             {
               "type": "paragraph",
-              "text": "A porcentagem não é a de mensagens respondidas pela IA: é a parcela das conversas em que esse ganho realmente ocorre. Não conte mensagens individuais como conversas completas."
+              "text": "O percentual é a parcela dos atendimentos qualificados em que você consegue esse ganho. Não conte mensagens individuais como atendimentos. Se parte das interações não libera tempo, reduza o percentual estimado."
             }
           ]
         },
@@ -2143,17 +2143,17 @@
             {
               "type": "list",
               "items": [
-                "Horas liberadas/mês = conversas × percentual resolvido ÷ 100 × minutos líquidos ÷ 60.",
+                "Investimento mensal Techway = conexões × R$ 50,00 + atendimentos qualificados × R$ 0,90 + novas reservas efetivadas pela IA privada × R$ 0,50.",
+                "Horas liberadas/mês = atendimentos qualificados × percentual que poupa tempo ÷ 100 × minutos líquidos ÷ 60.",
                 "Valor mensal do tempo = horas liberadas × valor da hora.",
-                "Saldo econômico mensal = valor do tempo − custo mensal total.",
-                "Retorno em 12 meses = 12 × saldo mensal − implantação.",
-                "ROI de 12 meses = retorno de 12 meses ÷ (implantação + 12 × custo mensal) × 100, quando o custo é maior que zero.",
-                "Prazo de recuperação = implantação ÷ saldo mensal positivo, quando há implantação."
+                "Saldo econômico mensal = valor mensal do tempo − investimento mensal.",
+                "Saldo em 12 meses = 12 × saldo mensal.",
+                "ROI em 12 meses = saldo em 12 meses ÷ (12 × investimento mensal) × 100."
               ]
             },
             {
               "type": "paragraph",
-              "text": "Se o saldo mensal for nulo ou negativo, não há recuperação estimada. Se não houver implantação, não existe investimento inicial a recuperar. Com custo total zero, a divisão do ROI não é definida."
+              "text": "O custo de implantação é zero nas condições comerciais atuais, portanto não há investimento inicial a recuperar. O custo estimado depende do número de conexões e do uso real; se o saldo for negativo, a capacidade liberada não compensou o investimento naquele cenário."
             }
           ]
         },
@@ -2163,11 +2163,11 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Imagine 300 conversas por mês, 60% com economia de quatro minutos, valor da hora de R$ 25, custo mensal de R$ 150 e implantação de R$ 300. A estimativa é de 12 horas liberadas por mês, valor do tempo de R$ 300, saldo mensal de R$ 150 e recuperação da implantação em dois meses."
+              "text": "Com uma conexão, 100 atendimentos qualificados e 30 novas reservas efetivadas pela IA no mês, o investimento estimado é de R$ 155,00. Se os 100 atendimentos pouparem seis minutos cada, a R$ 30,00 por hora de trabalho, serão 10 horas liberadas e R$ 300,00 de valor econômico do tempo."
             },
             {
               "type": "paragraph",
-              "text": "Ao longo de 12 meses, o valor do tempo seria R$ 3.600 e o custo total R$ 2.100. O saldo econômico estimado seria R$ 1.500, equivalente a cerca de 71,4% de ROI. Não é uma previsão de faturamento."
+              "text": "O saldo mensal estimado fica em R$ 145,00. Mantido o cenário em 12 meses, o custo é R$ 1.860,00 e o saldo econômico R$ 1.740,00, ROI aproximado de 93,5%. São hipóteses ilustrativas, não dados de um cliente real."
             }
           ]
         },
@@ -2177,20 +2177,20 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Use cenários conservador, intermediário e otimista. Antes de contratar, registre a situação inicial. Depois do piloto, substitua as hipóteses pelos dados observados e verifique se o tempo liberado foi convertido em trabalho útil, horas extras evitadas ou capacidade adicional."
+              "text": "Monte cenários conservador, intermediário e otimista. Registre a situação antes e depois da implantação e troque suas hipóteses pelos dados observados. Tempo liberado pode representar mais capacidade de atendimento ou menos horas extras, não necessariamente dinheiro em caixa."
             },
             {
               "type": "paragraph-link",
-              "before": "Para levantar os custos completos, veja ",
+              "before": "Conheça o ",
+              "label": "modelo de preço da Techway",
+              "href": "/blog/modelo-de-preco-techway",
+              "after": " para entender quando cada item entra na conta."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "Para comparar propostas de automação em geral, veja ",
               "label": "quanto custa automatizar o atendimento",
               "href": "/blog/quanto-custa-automatizar-atendimento",
-              "after": "."
-            },
-            {
-              "type": "paragraph-link",
-              "before": "Para decidir o que delegar, veja ",
-              "label": "como automatizar o atendimento pelo WhatsApp",
-              "href": "/blog/como-automatizar-atendimento-whatsapp",
               "after": "."
             }
           ]
@@ -2213,6 +2213,10 @@
     },
     "related": [
       {
+        "slug": "modelo-de-preco-techway",
+        "title": "Quanto custa a Techway? Entenda nosso modelo de preço"
+      },
+      {
         "slug": "quanto-custa-automatizar-atendimento",
         "title": "Quanto custa automatizar o atendimento pelo WhatsApp?"
       },
@@ -2233,6 +2237,150 @@
       "Calculadora",
       "Retorno da automação",
       "Produtividade"
+    ]
+  },
+  {
+    "slug": "modelo-de-preco-techway",
+    "title": "Quanto custa a Techway? Entenda nosso modelo de preço",
+    "subtitle": "Um valor por conexão e dois por uso real no atendimento. Veja o que entra na conta e simule o investimento na sua empresa.",
+    "seoTitle": "Preço da Techway: atendimento com IA pelo WhatsApp",
+    "metaDescription": "Conheça o modelo da Techway: R$ 50 por conexão/mês, R$ 0,90 por atendimento qualificado e R$ 0,50 por nova reserva, com implantação sem custo nas condições atuais.",
+    "author": "Equipe TECHWAY",
+    "date": "2026-12-31",
+    "layout": "editorial",
+    "featuredImage": "/atendimento-ia-capa.webp",
+    "featuredImageAlt": "Ilustração de atendimento de negócios com inteligência artificial.",
+    "featuredImageWidth": 1600,
+    "featuredImageHeight": 900,
+    "content": {
+      "introduction": "",
+      "introductionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Você não deveria precisar deixar de atender um cliente para responder outro no WhatsApp. A Techway oferece um atendente de IA personalizado e o Tech, gestor do seu atendimento. Nosso modelo comercial combina uma conexão mensal e valores que acompanham o uso real. Não é uma tarifa por mensagem. Nas condições comerciais atuais, a implantação não tem custo."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Três componentes do investimento",
+          "text": "",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**R$ 50,00 por conexão de WhatsApp por mês.** É a parte fixa de cada número conectado.",
+                "**R$ 0,90 por atendimento qualificado.** Uma vez por cliente e por dia em que a conversa qualifica.",
+                "**R$ 0,50 por novo agendamento efetivado.** Só quando seu atendente de IA cria uma nova reserva no atendimento ao cliente."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "O que conta como um atendimento?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Imagine um cliente que pergunta pelo WhatsApp, recebe uma resposta regular do atendente de IA, volta a conversar e recebe outra resposta regular. Essas duas trocas qualificam o atendimento. Um novo agendamento efetivado pelo atendente de IA também qualifica o atendimento no dia, mesmo que aconteça antes de completar as duas trocas."
+            },
+            {
+              "type": "paragraph",
+              "text": "Se o mesmo cliente mandar dez mensagens, tirar várias dúvidas ou voltar em outra conversa no mesmo dia, o atendimento qualificado conta uma única vez. Se retornar em outro dia e a interação qualificar novamente, conta para aquele novo dia. Mensagens automáticas ou intervenções humanas não substituem as trocas regulares cliente–IA."
+            }
+          ]
+        },
+        {
+          "title": "O que conta como um novo agendamento?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A tarifa de R$ 0,50 se aplica a uma nova reserva efetivamente criada pela IA no atendimento ao cliente. A consulta de horários, tentativa sem sucesso, repetição técnica, alteração de reserva ou cancelamento não geram essa tarifa. Agendamentos feitos pela equipe ou pelo Tech no grupo de gestão também não geram essa cobrança."
+            },
+            {
+              "type": "paragraph",
+              "text": "Quando a IA efetiva uma nova reserva, o atendimento daquele cliente se qualifica no mesmo dia. Se já estava qualificado, não é contado novamente; somente a nova reserva entra como item adicional."
+            }
+          ]
+        },
+        {
+          "title": "O que está incluído?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seu atendente e o Tech gestor fazem parte da solução de atendimento. O uso do Tech, os lembretes e as retomadas automáticas não são cobrados por si sós. Se a conversa retomada se tornar um atendimento qualificado, aplica-se a mesma regra de uma vez por cliente/dia."
+            },
+            {
+              "type": "paragraph",
+              "text": "A implantação está sem custo nas condições comerciais atuais: configuramos a solução com você, considerando as regras da sua empresa. Projetos e integrações novos fora do escopo são avaliados à parte, sempre com alinhamento prévio."
+            }
+          ]
+        },
+        {
+          "title": "Veja três cenários mensais",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Considere uma conexão de WhatsApp e as quantidades de atendimentos qualificados e novas reservas efetivadas pela IA abaixo."
+            },
+            {
+              "type": "list",
+              "items": [
+                "**50 atendimentos e 10 novas reservas:** R$ 50 + R$ 45 + R$ 5 = R$ 100,00.",
+                "**100 atendimentos e 30 novas reservas:** R$ 50 + R$ 90 + R$ 15 = R$ 155,00.",
+                "**200 atendimentos e 60 novas reservas:** R$ 50 + R$ 180 + R$ 30 = R$ 260,00."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "São estimativas, não faturas ou resultados de clientes. O uso mensal real pode variar. Se você não usa agenda, basta considerar zero novas reservas."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "Experimente a ",
+              "label": "calculadora de investimento e retorno",
+              "href": "/blog/calculadora-retorno-automacao",
+              "after": " para montar seu próprio cenário."
+            }
+          ]
+        }
+      ],
+      "conclusion": "",
+      "conclusionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Nosso objetivo é devolver tempo e ampliar sua capacidade de atendimento sem criar uma operação complicada para você. Entenda o modelo, teste cenários e converse com a Techway sobre como ele pode funcionar no seu negócio."
+        },
+        {
+          "type": "paragraph-link",
+          "before": "Confira o ",
+          "label": "atendimento e os agendamentos pelo WhatsApp",
+          "href": "/atendimento-agendamentos-whatsapp",
+          "after": "."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "calculadora-retorno-automacao",
+        "title": "Calculadora de retorno da automação de atendimento"
+      },
+      {
+        "slug": "quanto-custa-automatizar-atendimento",
+        "title": "Quanto custa automatizar o atendimento pelo WhatsApp?"
+      }
+    ],
+    "cta": {
+      "text": "Conheça o investimento para minha empresa",
+      "link": "/?origem=blog%2Fmodelo-de-preco-techway#precos"
+    },
+    "tags": [
+      "Techway",
+      "WhatsApp",
+      "Investimento",
+      "Automação"
     ]
   }
 ]

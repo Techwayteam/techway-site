@@ -1,6 +1,8 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
+const posts = require('../data/blogPosts.json');
 
 const html = fs.readFileSync(path.resolve(__dirname, '../out/index.html'), 'utf8');
 const main = html.split('<main')[1]?.split('</main>')[0] || '';
@@ -14,6 +16,9 @@ const required = [
   'Seu atendimento acompanha o crescimento do seu negócio.',
   'Seu WhatsApp chama. Você nem sempre pode parar para responder.',
   'Feito para pequenos negócios',
+  'Implantação sem custo',
+  'Entenda o modelo em detalhe',
+  'Simular meu investimento',
   'Começamos pelo atendimento que mais toma o seu tempo.',
   'O atendimento é só o começo.',
   'Hoje, começamos pelo atendimento e pela agenda no WhatsApp.',
@@ -48,7 +53,7 @@ assert(!readable.includes('Outros funcionários digitais fazem parte da nossa vi
 assert(readable.includes('Ideias e sugestões não são promessas de desenvolvimento.'), 'Evolução não deve prometer funcionalidades sem avaliação');
 assert.equal((main.match(/<h1\b/g) || []).length, 1, 'A home precisa de um único H1');
 assert(html.includes('href="/atendimento-agendamentos-whatsapp"'), "Link contextual da oferta ausente");
-for (const id of ['hero', 'solucoes', 'exemplo', 'como-funciona', 'limites', 'early-access', 'faq', 'visao', 'contato']) {
+for (const id of ['hero', 'solucoes', 'exemplo', 'como-funciona', 'limites', 'early-access', 'precos', 'faq', 'visao', 'contato']) {
   assert(html.includes('id="' + id + '"'), 'Âncora ausente: #' + id);
 }
 assert(readable.indexOf('O atendimento é só o começo.') < readable.indexOf('Seu negócio tem planos. Vamos abrir espaço para eles?'),
@@ -61,5 +66,17 @@ for (const name of ['luluzinha.jpg', 'tech.webp']) {
     ? bytes[0] === 255 && bytes[1] === 216
     : bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.toString('ascii', 8, 12) === 'WEBP'),
     'Avatar ausente ou corrompido: ' + name);
+}
+
+// Contrato D040: artigo educativo anterior preservado e publicação comercial separada.
+const costGuide = posts.find(p=>p.slug==='quanto-custa-automatizar-atendimento');
+assert.equal(crypto.createHash('sha256').update(JSON.stringify(costGuide)).digest('hex'), 'c6784926d6db3dec09fc93e1ea17e8a4fca296e53759682bed5d32d8c9f7fd0b', 'O guia educativo original é intocável nesta entrega');
+for (const route of ['index.html','atendimento-agendamentos-whatsapp.html']) {
+  const page = fs.readFileSync(path.resolve(__dirname, '../out',route),'utf8');
+  const pricing = page.split('id="precos"')[1]?.split('</section>')[0] || '';
+  assert(pricing, 'Seção modelo comercial ausente: '+route);
+  for(const price of ['50,00','0,90','0,50','100,00','155,00','260,00']) assert(pricing.includes(price),'Valor aprovado ausente: '+price);
+  assert(pricing.includes('Implantação sem custo')&&pricing.includes('Nas condições comerciais atuais.'),'Condição comercial atual ausente');
+  assert(pricing.includes('/blog/modelo-de-preco-techway')&&pricing.includes('/blog/calculadora-retorno-automacao'),'Jornada comercial incompleta');
 }
 console.log('Copy comercial aprovada: atendimento/agendamento, demo animada ilustrativa, crescimento conjunto, CTA e âncoras.');

@@ -2,6 +2,8 @@ import Link from "next/link"
 import { ArrowRight, CalendarCheck2, CheckCircle2, MessageCircle, UserRoundCheck } from "lucide-react"
 import Footer from "../components/Footer"
 import AgentRoles from "../components/AgentRoles"
+import PricingSection from "../components/PricingSection"
+import { pricingFAQ } from "../lib/pricing"
 import Header from "../components/Header"
 import Seo from "../components/Seo"
 import WhatsAppLink from "../components/WhatsAppLink"
@@ -47,9 +49,8 @@ const answers = [
       "Sim. O funcionário digital cuida das tarefas combinadas e permite continuidade humana quando surgem exceções, decisões ou assuntos fora de seu escopo.",
   },
   {
-    question: "O serviço tem preço fixo ou instalação automática?",
-    answer:
-      "Não há preço único publicado para todos os negócios. A proposta considera o fluxo, os serviços, a implantação e eventuais integrações. A operação é preparada e validada antes da habilitação.",
+    question: "Quanto custa contratar a Techway?",
+    answer: pricingFAQ,
   },
   {
     question: "A Techway também faz follow-up automático?",
@@ -196,7 +197,7 @@ export default function AtendimentoEAgendamentos() {
               </p>
               <p className="mt-4 leading-relaxed text-slate-700">
                 A próxima ideia da Techway pode nascer da sua empresa, mas novas funcionalidades,
-                integrações, valores e prazos são avaliados caso a caso — não fazem parte de uma
+                integrações fora do escopo e prazos são avaliados caso a caso — não fazem parte de uma
                 promessa automática.
               </p>
             </div>
@@ -206,11 +207,13 @@ export default function AtendimentoEAgendamentos() {
                 <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> Atendimento, agendamentos e retomada de conversas fazem parte da solução.</li>
                 <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> A configuração depende de serviços, horários, permissões e canais do negócio.</li>
                 <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> A retomada automática de conversas pode ser configurada na implantação.</li>
-                <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> O preço é definido conforme o escopo e a implantação de cada empresa.</li>
+                <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> Nas condições comerciais atuais, a implantação não tem custo e o valor mensal acompanha o uso.</li>
               </ul>
             </div>
           </div>
         </section>
+
+        <PricingSection page={page} />
 
         <section className="border-t border-slate-100 bg-white py-16 md:py-20" aria-labelledby="perguntas-title">
           <div className="mx-auto max-w-4xl px-4">
