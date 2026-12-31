@@ -9,7 +9,7 @@ import useContactPage from "../hooks/useContactPage"
 const PATH = "/atendimento-agendamentos-whatsapp"
 const TITLE = "Atendimento com IA e agendamentos pelo WhatsApp | Techway"
 const DESCRIPTION =
-  "A Techway oferece atendimento inteligente e agendamentos pelo WhatsApp para pequenos negócios. Entenda como funciona, o que já está disponível e como é a implantação."
+  "Atendimento com IA, agendamentos e retomada de conversas pelo WhatsApp para pequenos negócios. Conheça a implantação personalizada da Techway."
 
 // Esta identificação descreve apenas o serviço exibido nesta página.
 // Não pressupõe preço fixo, disponibilidade imediata em qualquer empresa ou execução sem implantação.
@@ -33,7 +33,7 @@ const answers = [
   {
     question: "A Techway já oferece agendamentos pelo WhatsApp?",
     answer:
-      "Sim. Atendimento e agendamentos já estão disponíveis para contratação. A implantação configura serviços, duração, horários, regras, recursos e permissões de cada empresa antes de habilitar os fluxos contratados.",
+      "Sim. Atendimento e agendamentos já estão disponíveis para contratação. A implantação configura serviços, duração, horários, regras, recursos e permissões antes de habilitar marcação, remarcação, cancelamento, confirmações e lembretes.",
   },
   {
     question: "É preciso instalar outro aplicativo para o cliente?",
@@ -53,7 +53,7 @@ const answers = [
   {
     question: "A Techway também faz follow-up automático?",
     answer:
-      "Follow-up automático não integra a oferta atual. Ideias e novas funcionalidades podem ser avaliadas conforme a necessidade do cliente, sem promessa antecipada de desenvolvimento ou prazo.",
+      "Sim. Seu atendente pode retomar conversas em momentos configurados, quando faz sentido, respeitando as regras da empresa e a continuidade humana. A funcionalidade é habilitada e ajustada na implantação.",
   },
 ]
 
@@ -84,8 +84,8 @@ export default function AtendimentoEAgendamentos() {
                 </h1>
                 <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-700">
                   A Techway cria funcionários digitais para pequenos negócios. Eles usam as informações
-                  aprovadas da empresa para responder clientes, organizar pedidos e apoiar agendamentos
-                  conforme serviços, horários e regras configurados. Tudo começa na conversa pelo WhatsApp,
+                  aprovadas da empresa para responder clientes, organizar pedidos, cuidar de agendamentos
+                  e retomar conversas quando apropriado. Tudo começa na conversa pelo WhatsApp,
                   e sua equipe continua no controle.
                 </p>
                 <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -102,7 +102,7 @@ export default function AtendimentoEAgendamentos() {
                   </Link>
                 </div>
                 <p className="mt-4 max-w-xl text-sm text-slate-600">
-                  O atendimento e a agenda já podem ser contratados. A ativação depende da configuração
+                  Atendimento, agendamentos e retomada de conversas já fazem parte da solução. A ativação depende da configuração
                   e da validação da operação de cada empresa.
                 </p>
               </div>
@@ -118,7 +118,7 @@ export default function AtendimentoEAgendamentos() {
                   </li>
                   <li className="flex items-start gap-3">
                     <CalendarCheck2 className="mt-0.5 h-6 w-6 shrink-0 text-blue-700" aria-hidden="true" />
-                    Apoia agendamentos conforme as regras da agenda.
+                    Marca, remarca e cancela conforme as regras da agenda.
                   </li>
                   <li className="flex items-start gap-3">
                     <UserRoundCheck className="mt-0.5 h-6 w-6 shrink-0 text-blue-700" aria-hidden="true" />
@@ -134,7 +134,7 @@ export default function AtendimentoEAgendamentos() {
           <div className="mx-auto max-w-6xl px-4">
             <p className="text-sm font-bold uppercase tracking-[0.12em] text-blue-700">O que o produto faz</p>
             <h2 id="tarefas-title" className="mt-3 max-w-3xl text-3xl font-extrabold text-[#102047] md:text-4xl">
-              Atendimento e agenda no mesmo fluxo de trabalho
+              Atendimento e gestão no mesmo fluxo de trabalho
             </h2>
             <p className="mt-4 max-w-3xl leading-relaxed text-slate-700">
               Não é uma lista de recursos futuros. Estes são os serviços que a Techway já oferece,
@@ -153,17 +153,25 @@ export default function AtendimentoEAgendamentos() {
                 <CalendarCheck2 className="h-7 w-7 text-blue-700" aria-hidden="true" />
                 <h3 className="mt-4 text-xl font-bold text-[#102047]">Agendamentos</h3>
                 <p className="mt-3 leading-relaxed text-slate-700">
-                  Agenda configurada com serviços, duração, disponibilidade e regras de marcação e alteração.
-                  O fluxo contratado é habilitado após preparação e testes.
+                  Consulta disponibilidade, marca, remarca e cancela conforme as regras. Confirmações e lembretes podem ser habilitados após preparação e testes.
                 </p>
               </article>
               <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
                 <ClipboardList className="h-7 w-7 text-blue-700" aria-hidden="true" />
                 <h3 className="mt-4 text-xl font-bold text-[#102047]">Apoio à equipe</h3>
                 <p className="mt-3 leading-relaxed text-slate-700">
-                  O histórico da conversa orienta a continuidade humana. Exceções e decisões importantes
-                  não precisam ser tratadas exclusivamente pelo agente.
+                  Você pode assumir a conversa quando precisar. Exceções e decisões importantes são encaminhadas com contexto.
                 </p>
+              </article>
+              <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+                <MessageCircle className="h-7 w-7 text-blue-700" aria-hidden="true" />
+                <h3 className="mt-4 text-xl font-bold text-[#102047]">Retomada de conversas</h3>
+                <p className="mt-3 leading-relaxed text-slate-700">Quando faz sentido, retoma atendimentos em momentos configurados e respeita a continuidade humana.</p>
+              </article>
+              <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+                <ClipboardList className="h-7 w-7 text-blue-700" aria-hidden="true" />
+                <h3 className="mt-4 text-xl font-bold text-[#102047]">Gestão com o Tech</h3>
+                <p className="mt-3 leading-relaxed text-slate-700">Seus clientes falam com seu atendente personalizado. Você fala com o Tech para consultar informações, gerenciar a agenda e acompanhar resumos, conforme a configuração.</p>
               </article>
             </div>
           </div>
@@ -227,9 +235,9 @@ export default function AtendimentoEAgendamentos() {
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-7">
               <h3 className="text-xl font-bold text-[#102047]">O que você precisa saber antes de contratar</h3>
               <ul className="mt-6 space-y-4">
-                <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> Atendimento e agendamentos já integram a oferta comercial.</li>
+                <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> Atendimento, agendamentos e retomada de conversas fazem parte da solução.</li>
                 <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> A configuração depende de serviços, horários, permissões e canais do negócio.</li>
-                <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> Follow-up automático não faz parte da oferta atual.</li>
+                <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> A retomada automática de conversas pode ser configurada na implantação.</li>
                 <li className="flex gap-3 text-slate-700"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-700" aria-hidden="true" /> O preço é definido conforme o escopo e a implantação de cada empresa.</li>
               </ul>
             </div>

@@ -1,5 +1,5 @@
 # T026 — revisão da oferta do site | janeiro 2027
-**Rascunho para validação do fundador (31/12/2026).** D038: Early Access não será mais um programa separado; Techway posicionada como parceira estratégica de crescimento. Demais textos são candidatos, não publicação autorizada. Implementação e validação visual vêm depois. Preservar URLs, estrutura e origem dos CTAs; manter contratos anteriores.
+**Direção aprovada pelo fundador (31/12/2026); prévia em validação.** D038: Early Access não será mais um programa separado; Techway posicionada como parceira estratégica de crescimento. Copy de parceria aprovada; textos de capacidades revisados na prévia, sem publicação autorizada. Preço e faturamento ficam para revisão específica. Preservar URLs, estrutura e origem dos CTAs; manter contratos anteriores.
 
 ## Promessa principal
 **Seu atendimento acompanha o crescimento do seu negócio.**

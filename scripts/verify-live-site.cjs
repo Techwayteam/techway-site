@@ -43,7 +43,7 @@ async function verifyPublicSite() {
 
   assert(service.data.includes('Como funciona um agendamento pelo WhatsApp?'), 'Conteúdo comercial ausente');
   assert(service.data.includes('O que é o funcionário digital da Techway?'), 'Perguntas frequentes não exportadas');
-  assert(service.data.includes('Follow-up automático não integra a oferta atual'), 'Limite da oferta ausente');
+  assert(service.data.includes('Seu atendente pode retomar conversas em momentos configurados'), 'Limite da oferta ausente');
   assert(service.data.includes('"@type":"Service"'), 'Service JSON-LD ausente no HTML');
   assert(service.data.includes('rel="canonical" href="https://techway.one/atendimento-agendamentos-whatsapp"'),
     'Canonical da solução divergente');

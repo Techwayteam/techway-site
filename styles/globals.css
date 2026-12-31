@@ -176,7 +176,7 @@ body {
   .tw-btn{min-height:48px;padding:0 14px;font-size:12px}
   .tw-btn-primary{width:100%}.tw-btn-outline{font-size:12px}
   .tw-trust-points{font-size:10px;gap:11px}
-  .tw-hero-art{height:362px;max-width:400px;margin-top:-15px}
+  .tw-hero-art{height:362px;max-width:400px;margin-top:12px}
   .tw-art-orb{left:5%;top:18px;width:90%}.tw-art-ring{left:9%;top:25px;width:82%}
   .tw-human{height:375px;left:4%}.tw-bot{width:105px;right:2%;top:5px}
   .tw-chat{font-size:10px;max-width:165px;padding:9px;gap:5px}

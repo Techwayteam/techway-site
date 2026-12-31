@@ -83,7 +83,7 @@ for (const phrase of [
   'O que é o funcionário digital da Techway?',
   'A Techway já oferece agendamentos pelo WhatsApp?',
   'O registro precisa acontecer no sistema.',
-  'Follow-up automático não integra a oferta atual.',
+  'Seu atendente pode retomar conversas em momentos configurados',
   'Simulação',
 ]) {
   if (phrase === 'Simulação') continue; // texto da demo está na home, não duplicar aqui

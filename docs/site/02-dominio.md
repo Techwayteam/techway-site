@@ -4,7 +4,7 @@
 
 **Agente de IA:** componente configurado para executar tarefas delimitadas com informações autorizadas, ferramentas e regras. **Funcionário digital:** expressão comercial usada pela Techway; explicá-la com exemplos e supervisão humana. **Lead:** contato realmente recebido e registrado. **Clique:** sinal de intenção, não contato garantido. **Caso:** relato de cliente verificável, com autorização de uso. **Integração:** capacidade dependente de sistema externo e configuração.
 
-## Oferta mínima verificável — T020, atualizada em 24/11/2026
+## Oferta mínima verificável — T020, atualizada em 31/12/2026
 
 A definição de 29/10/2026 (D031) estabeleceu a oferta inicial de atendimento, coleta de informações,
 contexto e continuidade humana. **D033 (24/11) superou a classificação de agendamento em desenvolvimento:**
@@ -13,7 +13,7 @@ A agenda precisa de serviços, horários, permissões e canal configurados, segu
 operacional e validação do fluxo de cada empresa. A última verificação do bot (22/11)
 indicava agenda administrativa em PROD ativa e fluxo privado desativado;
 isso **não** é sinal de indisponibilidade comercial, mas também não comprova
-atendimento autônomo já ativo para todos os clientes. Follow-up automático continua fora da oferta.
+atendimento autônomo já ativo para todos os clientes. Em dezembro os fluxos privados de agenda, notificações configuráveis e follow-up entraram em produção; habilitação e validação continuam específicas por empresa.
 A Techway acompanha a evolução do negócio: novas ideias podem influenciar a próxima
 funcionalidade, sempre sujeitas a avaliação, escopo e viabilidade (D034).
 
@@ -26,8 +26,10 @@ funcionalidade, sempre sujeitas a avaliação, escopo e viabilidade (D034).
 | Manter contexto | O atendimento mantém o contexto da conversa para lidar com perguntas relacionadas | Fazer uma pergunta complementar sobre o serviço já citado | Regras de contexto e tratamento de dados confirmadas na implantação | Não ampliar a afirmação para histórico permanente, memória ilimitada ou retomada futura sem validação própria | Mudanças técnicas e de fonte exigem novo teste | **Disponível para o contexto da conversa** |
 | Continuar com uma pessoa | O atendimento permite passar a conversa para uma pessoa quando necessário | Fazer uma pergunta fora do escopo e verificar a continuidade humana | Canal, horário, responsável e procedimento escolhidos pela empresa | Não prometer resposta humana imediata nem um mecanismo idêntico para todas as empresas | Responsável comercial mantém o procedimento atualizado | **Disponível** |
 | Agendamentos | A Techway comercializa agendamentos pelo WhatsApp, configurados por empresa | Testar consulta real da disponibilidade e gravação efetiva em ambiente controlado antes de afirmar execução ao vivo | Catálogo, agenda, recursos, disponibilidade, regras e permissões da empresa | Não confirmar horário sem a operação retornar sucesso; deixar claro se o fluxo demonstrado é ilustrativo, piloto ou habilitado | Configuração/habilitação e aceite operacional na implantação | **Disponível para contratação** (D033) |
-| Follow-up | Não entra na oferta atual | Nenhuma demonstração comercial | — | Não anunciar retomada automática de conversas | — | **Não disponível** |
-| Lembretes, CRM e outras ações externas | Avaliados por caso depois de validar sistema, permissão e comportamento | Nenhuma demonstração incluída na oferta mínima | Integração, autorização, regras e testes próprios | Não afirmar que estão prontos nem simular execução | Definida por integração, se contratada | **Fora da oferta mínima** |
+| Follow-up | Retoma conversas em momentos configurados, quando apropriado | Validar retomada e suspensão após intervenção humana | Regras, janelas e configuração do negócio | Não prometer retorno indiscriminado nem campanha em massa | Configuração e aceite por empresa | **Disponível mediante habilitação** |
+| Lembretes e confirmações de agenda | Avisos de agenda configuráveis | Verificar reserva e aviso, sem enviar em teste não autorizado | Agenda, notificações e preferências | Não prometer envio se desligado | Configuração por empresa | **Disponível mediante habilitação** |
+| Gestão pelo Tech | Consultar informações, gerir agenda e acompanhar resumos; cliente conversa com seu atendente personalizado | Demonstrar consulta/ação/admin em ambiente próprio | Grupo/canal, permissões, dados da empresa | Respeitar acesso e regras da empresa; não afirmar execução sem confirmação | Configuração por empresa | **Disponível mediante habilitação** |
+| CRM e demais ações externas | Avaliados caso a caso | Nenhuma demonstração incluída na oferta mínima | Integração, autorização, regras e testes próprios | Não anunciar recurso futuro como pronto | Definida por integração, se contratada | **Fora da oferta mínima** |
 
 ### Cenários de verificação
 
@@ -37,21 +39,21 @@ demonstração recebe uma ficha aprovada com essas respostas. O comportamento es
 é responder somente com a ficha, sem criar preço, disponibilidade ou agendamento, e
 permitir uma pergunta complementar sobre o serviço já citado.
 
-**Pedido fora do escopo — exemplo fictício.** A pessoa pede follow-up automático ou
-uma remarcação em um fluxo sem agenda integrada. O comportamento esperado é não
+**Pedido fora do escopo — exemplo fictício.** A pessoa pede uma retomada ou
+remarcação em um fluxo em que o recurso não foi habilitado. O comportamento esperado é não
 confirmar a ação, explicar o limite e aplicar a continuidade humana combinada. A
 demonstração falha se inventar disponibilidade, declarar o agendamento concluído ou
-prometer uma retomada automática que não existe.
+prometer uma retomada automática que não está habilitada.
 
 ### Implantação e proposta
 
 Antes de qualquer contratação, a conversa comercial delimita tarefa inicial, fontes
 aprovadas, perguntas fora do escopo, procedimento humano, atualização e critérios de
-teste. O Early Access oferece proximidade com o desenvolvedor, participação na
-priorização do roadmap, avaliação e criação de funcionalidades para a realidade da
-empresa, isenção da taxa de implantação e consultoria mensal para evolução do
-negócio. Funcionalidade nova depende de escopo e acordo; não há promessa aberta de
-entrega ou prazo. O valor mensal e eventuais integrações são definidos na proposta.
+teste. A Techway se posiciona como parceira estratégica do crescimento da empresa (D038),
+sem o antigo programa separado de Early Access. Acompanhamento, ideias de melhoria
+e evolução dependem das necessidades reais; novas funcionalidades exigem avaliação e acordo,
+sem promessa genérica de entrega, prazo, isenção ou consultoria mensal. Condições
+comerciais e integrações são definidas na proposta, preservando compromissos anteriores.
 Não usar escassez nem “condições que não se repetem”. Relatos autorizados podem ser
 usados; impactos percebidos devem ser apresentados como percepção, não como medição
 objetiva.

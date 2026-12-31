@@ -1,6 +1,8 @@
 # Aquisição orgânica — mapa temático e baseline (25/11/2026 BRT)
 
-Status: A/G e D/V publicados, smoke confirmado (PRs #26/#27). GSC em 25/11 BRT: 8/12 indexadas, incluindo A, serviço e quatro artigos antigos. G/D/V desconhecidos; /din_page detectada. Fundador solicitou as quatro novas URLs. F/O/R/T preparados em branch; sem publicação nesta etapa. Caso C e guia I permanecem em backlog.
+**Atualização 31/12/2026:** A/G, D/V e F/O/R/T estão publicados e os 12 artigos integram a listagem. A auditoria de 31/12 confirmou a indexação das 15 URLs prioritárias (home, blog, serviço e artigos). /din_page continua a exigir decisão DN005. Caso C e guia I permanecem em backlog. O estado e os números anteriores abaixo são checkpoints históricos.
+
+**Janeiro — ordem aprovada:** P0 reconciliar oferta, funcionalidades, FAQ, condições, CTAs, compatibilidade legada, medição e QA; P1 organizar os grupos de conhecimento e links; P1 expandir artigos seletivamente; P2 conectar Instagram ao blog; revisar resultados em janela comparável. Atualização da oferta em T026, com decisão D038: retirar Early Access como programa separado e posicionar Techway como parceira estratégica. Não publicar automaticamente.
 
 ## Objetivo e recorte
 Encontrar pequenos negócios no Brasil que precisam atender clientes e organizar horários pelo WhatsApp, converter visitas em conversas qualificadas. Marca: funcionários digitais, não exclusivamente salão; atendimento e agenda comercializáveis. Não criar páginas para funcionalidades futuras, nem prometer resultados. Preservar slugs e site estático. A página comercial /atendimento-agendamentos-whatsapp é o destino central, home marca, /blog hub editorial.

@@ -102,7 +102,7 @@ async function main(){
   await noJs.goto(base+'/atendimento-agendamentos-whatsapp',{waitUntil:'domcontentloaded'});
   const textOnly=await noJs.locator('main').innerText();
   assert(textOnly.includes('Atendimento com IA e agendamentos pelo WhatsApp'),'Conteúdo principal depende de JS');
-  assert(textOnly.includes('Follow-up automático não integra a oferta atual.'),'Limites precisam ser legíveis sem JS');
+  assert(textOnly.includes('Seu atendente pode retomar conversas em momentos configurados'),'Limites precisam ser legíveis sem JS');
   assert.equal(await noJs.locator('main h1').count(),1);
   await noJsContext.close();
   console.log('PASS GEO: resposta comercial e limites visíveis sem JavaScript');
