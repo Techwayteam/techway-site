@@ -3,6 +3,7 @@ import Link from "next/link"
 import Head from "next/head"
 import { ArrowRight, CalendarClock, Check, MessageCircle, UserRound } from "lucide-react"
 import Footer from "../components/Footer"
+import AgentRoles from "../components/AgentRoles"
 import Header from "../components/Header"
 import Testimonials from "../components/Testimonials"
 import WhatsAppLink from "../components/WhatsAppLink"
@@ -11,7 +12,7 @@ import useContactPage from "../hooks/useContactPage"
 import { absoluteUrl, serializeJsonLd } from "../lib/seo"
 
 const SITE_DESCRIPTION =
-  "Funcionários digitais para pequenos negócios: atendimento e agendamentos pelo WhatsApp, adaptados à rotina da sua empresa para você ganhar tempo e crescer."
+  "Atendimento com IA, agendamentos e retomada de conversas pelo WhatsApp para pequenos negócios. A Techway ajuda sua empresa a ganhar tempo e crescer."
 
 // Dados que identificam a marca e o site sem inventar loja física, endereço ou avaliações.
 const HOMEPAGE_STRUCTURED_DATA = {
@@ -79,17 +80,16 @@ const LandingConversao: React.FC = () => {
           <div className="tw-hero-glow" aria-hidden="true" />
           <div className="tw-hero-inner mx-auto grid max-w-6xl items-center gap-10 px-4 lg:grid-cols-2">
             <div className="tw-hero-copy">
-              <p className="tw-kicker-pill"><span aria-hidden="true">✦</span> Seu primeiro funcionário digital, no WhatsApp</p>
+              <p className="tw-kicker-pill"><span aria-hidden="true">✦</span> Atendimento com IA pelo WhatsApp</p>
               <h1>
-                Seu funcionário digital
-                <span> atende e agenda pelo WhatsApp.</span>
+                Seu atendimento acompanha
+                <span> o crescimento do seu negócio.</span>
               </h1>
               <p className="tw-hero-description">
-                A Techway cria funcionários digitais para ajudar pequenos negócios a ganhar tempo
-                e espaço para crescer. Começamos pelo atendimento e pelos agendamentos no WhatsApp:
-                seu funcionário responde dúvidas, organiza pedidos e ajuda a marcar horários
-                conforme as regras da sua empresa. Sua equipe assume quando precisa — e seguimos
-                juntos para evoluir o negócio.
+                A Techway cria atendentes de IA personalizados para pequenos negócios. Eles conversam
+                com seus clientes pelo WhatsApp, ajudam a resolver pedidos e agendamentos, retomam
+                conversas quando faz sentido e respeitam as regras da sua empresa. Você acompanha
+                e continua o atendimento quando precisar.
               </p>
               <div className="tw-hero-actions">
                 <WhatsAppLink message="Olá! Quero conhecer o funcionário digital para o WhatsApp da minha empresa."
@@ -144,31 +144,7 @@ const LandingConversao: React.FC = () => {
               </p>
             </div>
 
-            <div className="mt-12 grid gap-6 md:grid-cols-2">
-              {[
-                {
-                  title: "Respostas com os dados da sua empresa",
-                  text: "Horários, endereço, serviços e dúvidas frequentes são respondidos com base nas informações aprovadas pelo seu negócio.",
-                },
-                {
-                  title: "Pedidos organizados para sua equipe",
-                  text: "O funcionário digital coleta as primeiras informações e mantém o contexto para que a conversa não recomece do zero.",
-                },
-                {
-                  title: "Agendamentos pelo WhatsApp",
-                  text: "Além de responder clientes, seu funcionário digital pode organizar agendamentos conforme os horários, serviços e regras configurados para a empresa.",
-                },
-                {
-                  title: "Você assume quando precisa",
-                  text: "Exceções e decisões importantes seguem para uma pessoa, conforme as regras combinadas na implantação.",
-                },
-              ].map((item) => (
-                <article key={item.title} className="rounded-2xl border border-gray-200 bg-white p-7 shadow-sm">
-                  <h3 className="text-xl font-bold text-gray-950">{item.title}</h3>
-                  <p className="mt-3 leading-relaxed text-gray-600">{item.text}</p>
-                </article>
-              ))}
-            </div>
+            <AgentRoles />
             <Link
               href="/atendimento-agendamentos-whatsapp"
               className="mt-8 inline-flex items-center gap-2 rounded-xl border border-blue-200 bg-white px-5 py-3 font-bold text-blue-800 transition hover:border-blue-400 hover:bg-blue-50"
@@ -265,16 +241,16 @@ const LandingConversao: React.FC = () => {
                 O que seu funcionário digital já faz — e como colocá-lo em ação.
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-gray-600">
-                Atendimento e agendamentos já fazem parte das soluções que você pode
-                contratar. Configuramos cada funcionário digital com os serviços,
-                horários e regras da sua empresa antes de colocar o fluxo em operação.
+                Seu atendente usa informações, serviços, horários e regras da empresa.
+                Cada recurso é configurado e validado antes de ser habilitado. Você continua
+                no controle do que a IA pode fazer.
               </p>
             </div>
 
             <div className="mt-12 grid gap-6 md:grid-cols-3">
               <div className="rounded-2xl border border-green-200 bg-green-50 p-7">
                 <MessageCircle className="h-7 w-7 text-green-700" aria-hidden="true" />
-                <h3 className="mt-4 text-xl font-bold text-gray-950">Atendimento disponível</h3>
+                <h3 className="mt-4 text-xl font-bold text-gray-950">Atendimento personalizado</h3>
                 <p className="mt-3 leading-relaxed text-gray-700">
                   Respostas com informações da empresa, coleta de pedidos, contexto da conversa e passagem para a equipe.
                 </p>
@@ -283,16 +259,14 @@ const LandingConversao: React.FC = () => {
                 <CalendarClock className="h-7 w-7 text-amber-700" aria-hidden="true" />
                 <h3 className="mt-4 text-xl font-bold text-gray-950">Agendamentos disponíveis</h3>
                 <p className="mt-3 leading-relaxed text-gray-700">
-                  Agendamento pelo WhatsApp faz parte da oferta. A solução contempla a agenda
-                  e os fluxos de marcação e alteração, configurados e habilitados na implantação.
+                  Agenda com serviços, duração, disponibilidade e regras de marcação, alteração e cancelamento.
                 </p>
               </div>
               <div className="rounded-2xl border border-gray-300 bg-gray-50 p-7">
                 <UserRound className="h-7 w-7 text-gray-700" aria-hidden="true" />
-                <h3 className="mt-4 text-xl font-bold text-gray-950">Crescer com você</h3>
+                <h3 className="mt-4 text-xl font-bold text-gray-950">Gestão e controle</h3>
                 <p className="mt-3 leading-relaxed text-gray-700">
-                  Nossa parceria não termina na implantação. Ouvimos o que seu negócio precisa
-                  e avaliamos melhorias, sempre com escopo e condições combinados.
+                  Seu atendente e o Tech trabalham com as informações da mesma empresa. Você decide quando assumir a conversa e quais recursos habilitar.
                 </p>
               </div>
             </div>
@@ -304,24 +278,21 @@ const LandingConversao: React.FC = () => {
         <section id="early-access" className="tw-early scroll-mt-24 bg-gray-50 py-20 md:py-24">
           <div className="mx-auto max-w-5xl px-4">
             <div className="rounded-3xl border border-gray-200 bg-white p-7 shadow-sm md:p-12">
-              <p className="text-sm font-bold uppercase tracking-[0.18em] text-blue-700">Early Access</p>
+              <p className="text-sm font-bold uppercase tracking-[0.18em] text-blue-700">Parceria estratégica</p>
               <h2 className="mt-4 max-w-3xl text-3xl font-bold leading-tight md:text-5xl">
-                Comece pelo atendimento. Evolua com a Techway.
+                Seu negócio cresce. A Techway cresce junto com você.
               </h2>
               <p className="mt-5 max-w-3xl text-lg leading-relaxed text-gray-600">
-                Começamos com atendimento e agendamentos, soluções já disponíveis.
-                Depois, seguimos perto para entender o que ajuda sua empresa a trabalhar
-                melhor e crescer. A próxima funcionalidade da Techway pode até nascer
-                de um desafio seu!
+                Mais do que criar um atendente de IA, queremos ajudar sua empresa a trabalhar melhor
+                e aproveitar novas oportunidades. Começamos pelo que mais toma seu tempo
+                e evoluímos junto com as necessidades do seu negócio.
               </p>
 
-              <ul className="mt-9 grid gap-4 md:grid-cols-2" aria-label="Benefícios do Early Access">
+              <ul className="mt-9 grid gap-4 md:grid-cols-3" aria-label="Como construímos a parceria">
                 {[
-                  "Contato próximo com o desenvolvedor",
-                  "Sua rotina ajuda a orientar nossas prioridades",
-                  "Novas ideias avaliadas com você, caso a caso",
-                  "Isenção da taxa de implantação",
-                  "Consultoria mensal para evolução do negócio",
+                  "Solução personalizada para sua rotina",
+                  "Regras e prioridades definidas com você",
+                  "Evolução alinhada às necessidades do negócio",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 rounded-xl bg-gray-50 p-4 text-gray-700">
                     <Check className="mt-0.5 h-5 w-5 flex-none text-blue-600" aria-hidden="true" />
@@ -334,12 +305,12 @@ const LandingConversao: React.FC = () => {
                 integrações, valores e prazos são avaliados e definidos em cada proposta.
               </p>
               <WhatsAppLink
-                message="Olá! Quero entender se o Early Access faz sentido para minha empresa."
+                message="Olá! Quero entender como a Techway pode ajudar meu negócio a crescer."
                 page={contactPage}
                 cta="early-access"
                 className="mt-8 inline-flex items-center rounded-lg bg-blue-600 px-6 py-4 font-bold text-white transition hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
               >
-                Conversar sobre o Early Access
+                Vamos conversar sobre o seu negócio?
                 <ArrowRight className="ml-2 h-5 w-5" aria-hidden="true" />
               </WhatsAppLink>
             </div>
@@ -362,11 +333,11 @@ const LandingConversao: React.FC = () => {
                 },
                 {
                   question: "A Techway já trabalha com agendamentos?",
-                  answer: "Sim. Atendimento e agendamentos pelo WhatsApp já podem ser contratados. Configuramos serviços, horários, regras e permissões de cada empresa na implantação; a operação é habilitada após essa preparação. A solução já inclui gestão de reservas pela equipe.",
+                  answer: "Sim. Atendimento e agendamentos pelo WhatsApp já podem ser contratados. Configuramos serviços, horários, regras e permissões antes de habilitar marcação, remarcação e cancelamento. Confirmações, lembretes e gestão de reservas pela equipe também podem ser configurados.",
                 },
                 {
                   question: "Faz follow-up automático?",
-                  answer: "Ainda não. Follow-up automático não integra a oferta atual. Novas funções são avaliadas com cada empresa, sem promessa prévia de prazo.",
+                  answer: "Sim. Seu atendente pode retomar conversas em momentos configurados, quando faz sentido, respeitando as regras da empresa e a continuidade humana. A funcionalidade é habilitada e ajustada na implantação.",
                 },
                 {
                   question: "E se minha empresa precisar de uma função que ainda não existe?",
@@ -374,7 +345,7 @@ const LandingConversao: React.FC = () => {
                 },
                 {
                   question: "Quanto custa?",
-                  answer: "A proposta é definida depois de entendermos a primeira tarefa, os limites, a implantação e possíveis integrações. No Early Access, a taxa de implantação é isenta e há uma consultoria mensal.",
+                  answer: "A proposta é definida depois de entendermos a primeira tarefa, os limites, a implantação e possíveis integrações. Os valores e as condições são combinados na proposta.",
                 },
               ].map((item) => (
                 <details key={item.question} className="group py-5">

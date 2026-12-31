@@ -1,5 +1,11 @@
 # Progresso
 
+**Refinamento T026 (31/12, segunda prévia):** componente AgentRoles usado na home/serviço; dois blocos e quatro personagens existentes, distinguindo Luluzinha em operação de Bento/Clara ilustrativos. Tech atual otimizado. Ajustados estilos antigos de grade que interferiam nos retratos. Build, type-check, copy, SEO (18 páginas/16 URLs) e 52 CTAs aprovados; Chromium home e serviço a 1440, 390 e 360 px sem erros de JS/overflow, conferidos dois blocos e rótulos ilustrativos. Capturas da versão real no chat; aguarda revisão visual. Nenhuma publicação.
+
+## T026 — atualização da oferta, 31/12/2026 (prévia em revisão)
+
+D038 aprovada: parceria estratégica em vez de Early Access. Prévia na branch existente T026, sem merge ou deploy. Home, página de serviço, FAQ e ocorrência editorial do programa alinhadas; retomada de conversas, agenda e gestão com o Tech descritas conforme habilitação, continuidade humana e regras da empresa. Mantidos slugs, âncora e identificador histórico early-access para compatibilidade de links/atribuição, preços e demo ilustrativa. Type-check, build/export, guarda de home/SEO e 52 CTAs em 18 páginas (12 artigos, 16 URLs de sitemap) aprovados. Chromium local: home, serviço e blog em desktop 1440 e mobile 360/390, sem overflow/erros JS; FAQ expansível e imagens carregadas. Prévia entregada em capturas da renderização real; aguarda revisão do fundador. Não configura faturamento, não altera contrato vigente nem envia WhatsApp. Preço/calculadora, DN005, medição operacional T007 e revisão de CWV permanecem em etapas específicas.
+
 **Correção de homologação F/O/R/T:** CI #45742820576 identificou TS2339 no tipo do bloco editorial. Separados os discriminantes de comparação e calculadora, sem alteração do comportamento. Reexecutar todos os gates antes do merge.
 
 ## Aquisição orgânica e lote F/O/R/T — 25/11/2026 (BRT)

@@ -11,13 +11,13 @@ const readable = main.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, ' ')
   .replace(/\s+/g, ' ').trim();
 
 const required = [
-  'Seu funcionário digital atende e agenda pelo WhatsApp.',
+  'Seu atendimento acompanha o crescimento do seu negócio.',
   'Seu WhatsApp chama. Você nem sempre pode parar para responder.',
   'Feito para pequenos negócios',
   'Começamos pelo atendimento que mais toma o seu tempo.',
   'O atendimento é só o começo.',
   'Hoje, começamos pelo atendimento e pela agenda no WhatsApp.',
-  'A próxima funcionalidade da Techway pode até nascer',
+  'Seu negócio cresce. A Techway cresce junto com você.',
   'Se o seu negócio cresce, a Techway cresce junto.',
   'Avaliamos juntos',
   'Agendamentos disponíveis',
@@ -39,6 +39,9 @@ assert(demoSource.includes('data-from={message.from}'), 'A demo precisa diferenc
 assert(demoSource.includes('prefers-reduced-motion: reduce'), 'A demo deve respeitar acessibilidade de movimento');
 assert(!readable.includes('Agendamentos estão em desenvolvimento'), 'Oferta antiga da agenda não pode voltar');
 assert(!readable.includes('O agendamento autônomo pelos clientes ainda não está liberado como oferta padrão'), 'Oferta aprovada não pode ser descrita como indisponível');
+assert(!readable.includes('Early Access'), 'Programa antigo não deve aparecer na oferta');
+assert(!readable.includes('Follow-up automático não integra a oferta atual'), 'FAQ não pode contradizer a oferta atual');
+assert(readable.includes('Retoma conversas') && readable.includes('Seu gestor de atendimento.') && readable.includes('Exemplo ilustrativo') && readable.includes('Duas funções. Os mesmos dados da empresa.'), 'Capacidades atuais ausentes');
 assert(!readable.includes('Já faz agendamentos e follow-up?'), 'FAQ antiga não pode voltar');
 assert(!readable.includes('Atendimento da Empresa Exemplo'), 'Card antigo de chat estático não pode voltar');
 assert(!readable.includes('Outros funcionários digitais fazem parte da nossa visão de futuro'), 'Promessa genérica de módulos futuros não pode voltar');
