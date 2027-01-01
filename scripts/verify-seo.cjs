@@ -3,6 +3,7 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const site = require('../data/site.json');
 const posts = require('../data/blogPosts.json');
+const blogTopics = require('../data/blogTopics.json');
 
 const output = path.resolve(__dirname, '..', 'out');
 const results = [];
@@ -110,6 +111,22 @@ assert.equal(blog.title, site.blogTitle);
 assert.equal(blog.meta('description'), site.blogDescription);
 const listingData = JSON.parse(blog.html.match(/<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s)[1]);
 assert.deepEqual(listingData.props.pageProps.posts, [...posts].sort((a, b) => b.date.localeCompare(a.date)));
+const topicSlugs = blogTopics.flatMap(topic => topic.slugs);
+assert.equal(new Set(topicSlugs).size, topicSlugs.length, 'Artigo duplicado em temas');
+assert.deepEqual([...topicSlugs].sort(), posts.map(post => post.slug).sort(), 'Cobertura de temas incompleta');
+assert.equal(new Set(blogTopics.map(topic => topic.id)).size, blogTopics.length, 'ID de tema duplicado');
+const blogMain = blog.html.split('<main')[1]?.split('</main>')[0] || '';
+for (const topic of blogTopics) {
+  assert(blogMain.includes('href="#' + topic.id + '"'), 'Atalho de tema ausente: ' + topic.id);
+  assert(blogMain.includes('id="' + topic.id + '"'), 'Seção de tema ausente: ' + topic.id);
+  const section = blogMain.split('id="' + topic.id + '"')[1]?.split('</section>')[0] || '';
+  for (const slug of topic.slugs) {
+    const href = 'href="/blog/' + slug + '"';
+    assert(section.includes(href), 'Artigo ausente do tema: ' + slug);
+    assert.equal(blogMain.split(href).length - 1, 1, 'Card repetido: ' + slug);
+  }
+}
+assert.equal((blogMain.match(/<h1\b/g) || []).length, 1);
 
 for (const [route, post] of [['/blog', null], ...posts.map(post => [`/blog/${post.slug}`, post])]) {
   const page = post ? inspect(route) : blog;

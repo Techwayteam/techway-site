@@ -188,7 +188,7 @@ body {
 .tw-blog-card-media{height:205px;position:relative;overflow:hidden;background:#ecf2ff}
 .tw-blog-card-content{padding:23px;display:flex;flex-direction:column;flex:1}
 .tw-blog-card-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--tw-muted);font-size:11px;font-weight:700}
-.tw-blog-card h3{margin-top:15px;color:var(--tw-navy);font-size:20px;line-height:1.35;letter-spacing:-.035em;font-weight:800}
+.tw-blog-card h4{margin-top:15px;color:var(--tw-navy);font-size:20px;line-height:1.35;letter-spacing:-.035em;font-weight:800}
 .tw-blog-card-summary{margin-top:12px;color:#63748d;font-size:14px;line-height:1.7;flex:1}
 .tw-blog-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
 .tw-blog-tags>span{padding:6px 9px;border-radius:40px;background:#edf3ff;color:#2864c3;font-size:10px;font-weight:700}
@@ -267,3 +267,14 @@ body {
  .tw-price-footer,.tw-price-links{align-items:stretch}
  .tw-price-links>a,.tw-price-footer>.tw-btn{width:100%;text-align:center}
 }
+
+/* Blog: temas estáticos, navegáveis e acessíveis. Todos os artigos continuam no HTML. */
+.tw-blog-topic-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.tw-blog-topic-nav a{display:inline-flex;align-items:center;border:1px solid #d5e2fa;border-radius:999px;padding:10px 16px;color:#184cad;background:#f4f7ff;font-weight:700;font-size:14px;line-height:1.35;text-decoration:none}
+.tw-blog-topic-nav a:hover{background:#e8f0ff;border-color:#1457f5}
+.tw-blog-topic-nav a:focus-visible{outline:3px solid var(--tw-blue);outline-offset:3px}
+.tw-blog-topic{padding:36px 0 42px;scroll-margin-top:108px;border-bottom:1px solid var(--tw-stroke)}
+.tw-blog-topic:last-child{border-bottom:0;padding-bottom:0}
+.tw-blog-topic>h3{color:var(--tw-navy);font-size:clamp(22px,2.4vw,30px);line-height:1.2;font-weight:800;letter-spacing:-.035em}
+.tw-blog-topic-description{margin:10px 0 24px;color:var(--tw-muted);line-height:1.65;font-size:15px}
+@media(max-width:690px){.tw-blog-topic{padding:30px 0 34px;scroll-margin-top:100px}.tw-blog-topic-nav{gap:8px}.tw-blog-topic-nav a{font-size:13px;padding:9px 12px}.tw-blog-topic-description{margin-bottom:18px}}

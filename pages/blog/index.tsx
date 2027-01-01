@@ -5,6 +5,7 @@ import { GetStaticProps } from 'next';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import blogPosts from '../../data/blogPosts.json';
+import blogTopics from '../../data/blogTopics.json';
 import Seo from '../../components/Seo';
 import site from '../../data/site.json';
 
@@ -55,8 +56,20 @@ const BlogHome: React.FC<BlogProps> = ({ posts }) => {
               </div>
               <span>{posts.length} artigos</span>
             </div>
-            <div className="tw-blog-cards">
-              {posts.map((post) => (
+            <nav className="tw-blog-topic-nav" aria-label="Explorar artigos por tema">
+              {blogTopics.map(topic => (
+                <a key={topic.id} href={`#${topic.id}`}>{topic.title}</a>
+              ))}
+            </nav>
+            {blogTopics.map(topic => (
+              <section key={topic.id} id={topic.id} className="tw-blog-topic" aria-labelledby={`topic-${topic.id}`}>
+                <h3 id={`topic-${topic.id}`}>{topic.title}</h3>
+                <p className="tw-blog-topic-description">{topic.description}</p>
+                <div className="tw-blog-cards">
+                  {topic.slugs.map(slug => {
+                    const post = posts.find(item => item.slug === slug);
+                    if (!post) throw new Error(`Artigo não encontrado no tema: ${slug}`);
+                    return (
                 <Link href={`/blog/${post.slug}`} key={post.slug} className="tw-blog-card group">
                   <div className="tw-blog-card-media">
                     <StaticImage
@@ -73,7 +86,7 @@ const BlogHome: React.FC<BlogProps> = ({ posts }) => {
                       <span aria-hidden="true">·</span>
                       <span>Leitura Techway</span>
                     </p>
-                    <h3>{post.title}</h3>
+                    <h4>{post.title}</h4>
                     <p className="tw-blog-card-summary">{post.subtitle}</p>
                     <div className="tw-blog-tags">
                       {post.tags.slice(0, 3).map(tag => <span key={tag}>{tag}</span>)}
@@ -81,8 +94,11 @@ const BlogHome: React.FC<BlogProps> = ({ posts }) => {
                     <span className="tw-blog-card-action">Ler artigo <span aria-hidden="true">→</span></span>
                   </div>
                 </Link>
-              ))}
-            </div>
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
           </div>
         </section>
       </main>
