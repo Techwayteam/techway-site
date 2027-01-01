@@ -22,6 +22,8 @@ Baseline e candidato com `next build`, export estático servido no loopback, mes
 | Privacidade | 93 → 88 | 3,23 → 3,13 s | 96 → 100 |
 | Termos | 93 → 93 | 3,28 → 3,23 s | 96 → 100 |
 
+No par desktop do artigo, a nota passou de 89 para 99 e o LCP de 2,2 para 0,9 s (acessibilidade 100 nos dois).
+
 A meta indicativa de LCP ≤2,5 s não foi demonstrada no teste mobile; a pontuação da home também não melhorou nesse par. Repetir a coleta no mesmo perfil externo do diagnóstico **se/quando publicado**; não confundir laboratório com P75 de usuários reais, nem nota automática com conformidade geral de acessibilidade.
 
 ## Verificação

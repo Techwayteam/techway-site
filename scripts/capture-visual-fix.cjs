@@ -31,6 +31,7 @@ async function main(){
       const rect=await stage.boundingBox();
       assert(rect&&rect.x>=-1&&rect.x+rect.width<=viewport.width+1,'Hero vetorial fora do viewport');
     }
+    await page.locator('.tw-revamp > header img').evaluate(logo=>logo.decode());
     const metrics=await page.evaluate(()=>{
       const a=document.querySelector('article > header');
       const h=document.querySelector('.tw-revamp > header');

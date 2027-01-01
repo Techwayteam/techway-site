@@ -47,6 +47,7 @@ export default function Header(): JSX.Element {
             width={120}
             height={40}
             sizes={useLightHeader ? "120px" : "198px"}
+            loading="eager"
             priority={isHome}
             className="h-8 w-auto"
           />
