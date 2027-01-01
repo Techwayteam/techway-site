@@ -22,6 +22,9 @@ const ALLOWED_BLOG_ORIGINS = new Set([
   'blog/quanto-custa-automatizar-atendimento',
   'blog/calculadora-retorno-automacao',
   'blog/modelo-de-preco-techway',
+  'blog/etiquetas-whatsapp-business',
+  'blog/como-recuperar-clientes-whatsapp',
+  'blog/teste-cliente-oculto-atendimento-whatsapp',
 ])
 
 const normalizeContactCode = (value: string): string =>

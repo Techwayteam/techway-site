@@ -208,3 +208,6 @@ sem Rich Results Test remoto, Search Console, dispositivo físico ou auditoria
 completa de acessibilidade. Consultas anteriores permanecem históricas.
 
 Builds de S01/T006/T007 foram feitos em cópia isolada para preservar `out` da prévia ativa. Persistem avisos antigos de Browserslist e download de fonte. Imagens são fictícias e não prova comercial. QA local não comprova indexação, entrega de WhatsApp, uso real da planilha ou disponibilidade das integrações ilustradas.
+
+
+**01/01/2027 — integração Instagram/blog:** três artigos autorizados pelo fundador e preparados na [PR #36](https://github.com/Techwayteam/techway-site/pull/36), com capas próprias, variantes WebP, classificação por tema, links contextuais, metadados e origem comercial. Revisão semanal conjunta conforme [ponte editorial](editorial/ponte-instagram-blog-janeiro-2027.md), sem publicação automática. Estado de publicação depende de CI/deploy/smoke; comprovação em comentário da PR. T007 permanece adiada.

@@ -670,6 +670,13 @@
               "label": "o dilema de cuidar do cliente ou do negócio",
               "href": "/blog/cuidar-do-cliente-ou-do-negocio",
               "after": ". Ele ajuda a identificar onde a automação pode liberar tempo."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "Se precisa achar pedidos pendentes e organizar contatos, veja ",
+              "label": "como usar etiquetas no WhatsApp Business",
+              "href": "/blog/etiquetas-whatsapp-business",
+              "after": "."
             }
           ]
         },
@@ -721,6 +728,13 @@
               "label": "Seu cliente não quer uma resposta automática",
               "href": "/blog/atendimento-ia-alem-respostas-automaticas",
               "after": "."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "Para conversas que ficaram em aberto, leia ",
+              "label": "sete formas de retomar clientes que sumiram",
+              "href": "/blog/como-recuperar-clientes-whatsapp",
+              "after": ", com exemplos de quando continuar ou respeitar o silêncio."
             }
           ]
         },
@@ -766,6 +780,13 @@
             {
               "type": "paragraph",
               "text": "Depois da ativação, revise amostras com autorização e sem expor dados dos clientes. Corrija as informações e regras antes de ampliar o escopo."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "Para avaliar o processo antes e depois da implantação, experimente ",
+              "label": "seis testes de cliente oculto no atendimento",
+              "href": "/blog/teste-cliente-oculto-atendimento-whatsapp",
+              "after": "."
             }
           ]
         },
@@ -854,6 +875,18 @@
       {
         "slug": "quanto-custa-automatizar-atendimento",
         "title": "Quanto custa automatizar o atendimento pelo WhatsApp?"
+      },
+      {
+        "slug": "etiquetas-whatsapp-business",
+        "title": "Etiquetas no WhatsApp Business: 5 formas de organizar seus clientes"
+      },
+      {
+        "slug": "como-recuperar-clientes-whatsapp",
+        "title": "Cliente sumiu no WhatsApp? 7 formas de retomar a conversa sem insistir"
+      },
+      {
+        "slug": "teste-cliente-oculto-atendimento-whatsapp",
+        "title": "Cliente oculto: 6 testes para descobrir onde seu atendimento perde oportunidades"
       }
     ],
     "cta": {
@@ -2440,6 +2473,730 @@
       "WhatsApp",
       "Investimento",
       "Automação"
+    ]
+  },
+  {
+    "slug": "etiquetas-whatsapp-business",
+    "title": "Etiquetas no WhatsApp Business: 5 formas de organizar seus clientes",
+    "subtitle": "Organize suas conversas por atendimento, etapa da venda, relacionamento, interesse e origem. Aprenda a criar etiquetas e combiná-las na rotina.",
+    "seoTitle": "Etiquetas no WhatsApp Business: como organizar clientes | Techway",
+    "metaDescription": "Aprenda a criar etiquetas no WhatsApp Business e organize seus clientes por atendimento, etapa da venda, relacionamento, interesse e origem.",
+    "author": "Equipe TECHWAY",
+    "date": "2027-01-01",
+    "layout": "editorial",
+    "featuredImage": "/blog-etiquetas-whatsapp-business.webp",
+    "featuredImageAlt": "Ilustração de empreendedora organizando conversas com etiquetas coloridas no WhatsApp.",
+    "featuredImageWidth": 1600,
+    "featuredImageHeight": 900,
+    "content": {
+      "introduction": "",
+      "introductionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "As etiquetas do WhatsApp Business ajudam você a encontrar conversas sem ficar procurando cliente por cliente. É possível criar marcadores por nome e cor, atribuir mais de um à mesma conversa e localizar os contatos de uma determinada categoria. Em versões mais recentes, esse recurso pode aparecer como **Listas**."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe aquela pessoa que pediu um orçamento ontem, mas você não lembra mais o nome? Com uma etiqueta “Enviar proposta”, dá pra saber onde procurar. E esse é só um jeito de usar o recurso."
+        }
+      ],
+      "sections": [
+        {
+          "title": "1. Organize pelo tipo de atendimento",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Se você recebe pedidos bem diferentes ao longo do dia, comece separando as conversas pelo que precisa resolver."
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Agendamento:** quem quer marcar um horário.",
+                "**Encaixe:** quem precisa de uma vaga que ainda não encontrou.",
+                "**Promoção ou pacote:** quem está buscando uma condição ou oferta específica.",
+                "**Suporte:** quem precisa de ajuda depois da compra."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Assim, quando surgir uma oportunidade na agenda, você consegue localizar as conversas que aguardam encaixe. Antes de entrar em contato, confira se a necessidade ainda existe e se a pessoa espera o retorno."
+            }
+          ]
+        },
+        {
+          "title": "2. Organize pela etapa da venda",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Não é a mesma coisa ter uma conversa nova e ter uma proposta que você prometeu entregar. Use etapas que indiquem sua próxima ação:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Apresentação.",
+                "Enviar proposta.",
+                "Proposta enviada.",
+                "Negociação.",
+                "Negócio fechado."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Troque a etiqueta de etapa quando a situação mudar. Uma proposta que acabou de ser enviada deve deixar de aparecer como “Enviar proposta”. Evite ter duas etapas atuais contraditórias."
+            }
+          ]
+        },
+        {
+          "title": "3. Organize pelo tipo de contato",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Quem chega pela primeira vez costuma precisar de informações diferentes de quem já conhece seu negócio."
+            },
+            {
+              "type": "paragraph",
+              "text": "Você pode separar novos clientes, recorrentes, inativos e fornecedores. Use categorias respeitosas e úteis à operação; não registre rótulos pejorativos ou informações sensíveis que não sejam necessárias ao atendimento."
+            }
+          ]
+        },
+        {
+          "title": "4. Organize pelo interesse",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Se você vende produtos, serviços ou pacotes diferentes, identificar o interesse ajuda a preparar conversas e ofertas relevantes. Uma loja de roupas pode separar quem procurou peças para uma festa de quem pediu uniforme. Uma prestadora de serviços pode marcar o interesse em determinado pacote."
+            },
+            {
+              "type": "paragraph",
+              "text": "Use o que a pessoa realmente informou; não tente adivinhar preferências. E não confunda interesse com autorização para disparar publicidade."
+            }
+          ]
+        },
+        {
+          "title": "5. Organize pela origem",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Como as pessoas descobrem seu negócio? Instagram, indicação, Google, Maps, Facebook e outros canais são possibilidades."
+            },
+            {
+              "type": "paragraph",
+              "text": "Se fizer sentido para sua rotina, pergunte naturalmente “Como você conheceu a gente?” e marque a resposta. Não precisa preencher à força. Quando a origem for desconhecida, deixe em aberto em vez de inventar."
+            }
+          ]
+        },
+        {
+          "title": "O melhor é combinar etiquetas",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Veja três exemplos fictícios:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Mariana:** Novo + Agendamento + Instagram. Você sabe o que ela precisa e por onde chegou.",
+                "**Rafael:** Recorrente + Pacote + Negociação. Você sabe que ele já conhece a empresa e ainda está decidindo.",
+                "**Fernanda:** Novo + Proposta enviada + Indicação. Vale conferir se a proposta respondeu o que ela perguntou."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Não precisa criar todas as categorias de uma vez. Comece pelas três perguntas mais difíceis de responder quando você abre o WhatsApp hoje."
+            }
+          ]
+        },
+        {
+          "title": "Como criar e aplicar etiquetas no WhatsApp Business",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "O nome e a posição dos menus podem variar. A Central de Ajuda informa que a migração de etiquetas para listas acontece gradualmente."
+            },
+            {
+              "type": "paragraph",
+              "text": "**No Android:** abra a área de conversas e procure a opção de etiquetas no menu de três pontos (ou Listas, conforme a versão). Crie uma categoria e salve. Para marcar uma conversa, mantenha-a pressionada, escolha o ícone de etiqueta e selecione os marcadores necessários. Volte à área de etiquetas para localizar as conversas."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "**No iPhone:** no layout com Listas, abra Ferramentas, entre em Listas e crie uma nova. Depois, pressione a conversa e escolha a opção de adicioná-la à lista. Consulte a ",
+              "label": "Central de Ajuda para Android",
+              "href": "https://faq.whatsapp.com/3398508707096369/?cms_platform=android&locale=pt_BR",
+              "after": "."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "Para iOS, consulte a ",
+              "label": "Central de Ajuda para iPhone",
+              "href": "https://faq.whatsapp.com/3398508707096369/?cms_platform=iphone&locale=pt_BR",
+              "after": " se os menus forem diferentes."
+            }
+          ]
+        },
+        {
+          "title": "Uma rotina de cinco minutos",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Antes de começar o expediente, olhe as conversas que exigem uma ação sua. Ao finalizar um atendimento, atualize a etapa. No fim da semana, revise o que ficou pendente e retire os marcadores que já não servem."
+            },
+            {
+              "type": "paragraph",
+              "text": "Etiquetas organizam o trabalho, mas não resolvem por você todas as tarefas que estão na conversa. Se você ainda precisa abrir cada mensagem, consultar horários e elaborar respostas, vale descobrir o que pode delegar."
+            }
+          ]
+        }
+      ],
+      "conclusion": "",
+      "conclusionBlocks": [
+        {
+          "type": "paragraph-link",
+          "before": "A Techway pode configurar um atendente de IA para cuidar de tarefas autorizadas no WhatsApp e um gestor digital para acompanhar a operação. Conheça ",
+          "label": "como automatizar o atendimento pelo WhatsApp",
+          "href": "/blog/como-automatizar-atendimento-whatsapp",
+          "after": "."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quer descobrir o que pode sair da sua rotina de atendimento?"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "WhatsApp — Como usar etiquetas no Android",
+        "url": "https://faq.whatsapp.com/3398508707096369/?cms_platform=android&locale=pt_BR"
+      },
+      {
+        "title": "WhatsApp — Como usar etiquetas no iPhone",
+        "url": "https://faq.whatsapp.com/3398508707096369/?cms_platform=iphone&locale=pt_BR"
+      },
+      {
+        "title": "Techway — 5 formas de organizar seus clientes usando etiquetas",
+        "url": "https://www.instagram.com/p/DhabQmclGiW/"
+      }
+    ],
+    "related": [
+      {
+        "slug": "como-automatizar-atendimento-whatsapp",
+        "title": "Como automatizar o atendimento pelo WhatsApp: guia para pequenos negócios"
+      },
+      {
+        "slug": "como-recuperar-clientes-whatsapp",
+        "title": "Cliente sumiu no WhatsApp? 7 formas de retomar a conversa sem insistir"
+      },
+      {
+        "slug": "teste-cliente-oculto-atendimento-whatsapp",
+        "title": "Cliente oculto: 6 testes para descobrir onde seu atendimento perde oportunidades"
+      }
+    ],
+    "cta": {
+      "text": "Conheça a Techway",
+      "link": "/?origem=blog%2Fetiquetas-whatsapp-business#solucoes"
+    },
+    "tags": [
+      "WhatsApp Business",
+      "Etiquetas",
+      "Organização"
+    ]
+  },
+  {
+    "slug": "como-recuperar-clientes-whatsapp",
+    "title": "Cliente sumiu no WhatsApp? 7 formas de retomar a conversa sem insistir",
+    "subtitle": "Sete situações e exemplos de mensagens para retomar conversas, ajudar o cliente a decidir e reconhecer quando é melhor parar.",
+    "seoTitle": "Como recuperar clientes que sumiram no WhatsApp | Techway",
+    "metaDescription": "Veja sete situações e mensagens de follow-up para retomar clientes no WhatsApp, esclarecer dúvidas, respeitar o tempo de resposta e saber quando parar.",
+    "author": "Equipe TECHWAY",
+    "date": "2027-01-01",
+    "layout": "editorial",
+    "featuredImage": "/blog-como-recuperar-clientes-whatsapp.webp",
+    "featuredImageAlt": "Ilustração de dois balões de mensagem, relógio e uma nova resposta que retoma uma conversa.",
+    "featuredImageWidth": 1600,
+    "featuredImageHeight": 900,
+    "content": {
+      "introduction": "",
+      "introductionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Para retomar uma conversa com um cliente que parou de responder, releia o último pedido, identifique o que ficou pendente e só mande uma mensagem se ela ajudar a avançar. Se a pessoa já disse que prefere esperar ou pediu para não receber novos contatos, respeite a decisão."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nem todo silêncio significa desinteresse. Às vezes o cliente está ocupado, ainda está comparando opções ou não entendeu uma informação. Mas sair mandando “E aí, decidiu?” pra todo mundo não resolve isso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira sete situações e exemplos para adaptar ao seu negócio. São alternativas, **não sete mensagens para enviar à mesma pessoa**."
+        }
+      ],
+      "sections": [
+        {
+          "title": "1. A pessoa parou de responder no meio de uma conversa",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Quando já existia uma troca ativa e uma informação ficou pendente, um toque leve pode ajudar. Se fizer sentido naquele contexto, espere alguns minutos em vez de mandar mensagens consecutivas."
+            },
+            {
+              "type": "quote",
+              "text": "**Exemplo:** “Ainda tá por aí? Se preferir, a gente continua daqui a pouco.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Se você já respondeu tudo e não há nenhuma ação necessária, não precisa retomar só porque o cliente ficou em silêncio."
+            }
+          ]
+        },
+        {
+          "title": "2. O cliente está indeciso entre opções",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Se ele comparou dois produtos ou serviços, relembre o critério que parecia importante. Você tem uma informação nova que realmente facilita a escolha?"
+            },
+            {
+              "type": "quote",
+              "text": "**Exemplo:** “Você comentou que o prazo é importante. Quer que eu compare as duas opções por esse lado?”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Assim, a próxima mensagem ajuda a decidir em vez de simplesmente cobrar uma resposta."
+            }
+          ]
+        },
+        {
+          "title": "3. Enviou o orçamento e ninguém respondeu",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Antes de oferecer desconto, confira se o orçamento está completo. A pessoa sabe o que está incluso, o prazo e as condições de pagamento? Talvez a dúvida seja uma delas."
+            },
+            {
+              "type": "quote",
+              "text": "**Exemplo:** “Ficou alguma dúvida sobre o orçamento que te mandei? Posso te explicar por aqui.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Se faltou algo que você ficou de enviar, não cobre o cliente. Envie a informação que prometeu."
+            }
+          ]
+        },
+        {
+          "title": "4. O expediente está acabando",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Se o atendimento ainda estava em andamento, deixe claro que pode continuar depois, sem criar uma urgência inventada."
+            },
+            {
+              "type": "quote",
+              "text": "**Exemplo:** “Vou encerrar por hoje. Quando quiser continuar, é só me chamar por aqui.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Use apenas se realmente houver uma conversa a concluir, e não para mandar um aviso padrão a todas as pessoas que passaram pelo seu WhatsApp."
+            }
+          ]
+        },
+        {
+          "title": "5. O cliente pediu um horário e não marcou",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Se alguém procurou um horário e não conseguiu decidir, pode ser útil retomar no dia seguinte com alternativas, desde que ainda haja interesse provável e autorização para o contato."
+            },
+            {
+              "type": "quote",
+              "text": "**Exemplo:** “Ontem você perguntou sobre horários depois das seis. Quer que eu veja o que está livre esta semana?”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Não ofereça um horário que você não verificou. E, se o agendamento já aconteceu, não mande uma mensagem como se ainda estivesse pendente."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "Veja também ",
+              "label": "como funciona o agendamento automático pelo WhatsApp",
+              "href": "/blog/agendamento-automatico-whatsapp",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "title": "6. Já faz uma semana",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Em uma negociação que ainda faz sentido, uma última mensagem pode esclarecer se vale deixar a oportunidade para outro momento."
+            },
+            {
+              "type": "quote",
+              "text": "**Exemplo:** “Ainda faz sentido a gente conversar sobre isso ou prefere deixar pra outra hora?”"
+            },
+            {
+              "type": "paragraph",
+              "text": "O intervalo de uma semana é apenas um exemplo, não uma regra para todos os negócios. Não há motivo para reabrir um assunto que já foi encerrado. Se não houver resposta, deixe o cliente à vontade."
+            }
+          ]
+        },
+        {
+          "title": "7. A pessoa disse que vai te procurar",
+          "text": "",
+          "blocks": [
+            {
+              "type": "quote",
+              "text": "“Vou pensar com calma. Quando decidir, te chamo.”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Nesse caso, a melhor retomada pode ser nenhuma. Respeite o combinado. Se ela voltar depois, retome o contexto que for relevante em vez de obrigá-la a explicar tudo de novo."
+            }
+          ]
+        },
+        {
+          "title": "Como organizar o acompanhamento sem depender da memória",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Você pode começar com uma etiqueta de “Proposta enviada” e uma lista de retornos combinados. Anote apenas o necessário: o que ficou pendente, quem é responsável e quando o contato faz sentido."
+            },
+            {
+              "type": "paragraph",
+              "text": "Antes de enviar, confira:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "A pessoa autorizou e espera uma comunicação sobre esse assunto?",
+                "O pedido continua em aberto?",
+                "Tenho algo útil para acrescentar?",
+                "Já houve recusa, pedido para parar ou intervenção de outra pessoa?",
+                "As informações de preço e disponibilidade continuam corretas?"
+              ]
+            },
+            {
+              "type": "paragraph-link",
+              "before": "A ",
+              "label": "política de mensagens do WhatsApp Business",
+              "href": "https://business.whatsapp.com/policy?lang=pt_BR",
+              "after": " exige permissão para comunicações posteriores, respeito a pedidos de interrupção e uma experiência sem spam. A Plataforma do WhatsApp Business também tem regras próprias para mensagens iniciadas pela empresa. Verifique as condições do canal que utiliza."
+            }
+          ]
+        },
+        {
+          "title": "E se você não precisasse lembrar de cada conversa?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A Techway permite configurar retomadas automáticas de acordo com o contexto, a autorização e as regras da empresa. A ideia é que o atendente reconheça quando continuar e quando deixar o cliente tranquilo. O dono também pode assumir a conversa quando precisar."
+            }
+          ]
+        }
+      ],
+      "conclusion": "",
+      "conclusionBlocks": [
+        {
+          "type": "paragraph-link",
+          "before": "O envio isolado de uma mensagem de retomada não tem cobrança à parte no modelo atual da Techway. Atendimentos qualificáveis e novos agendamentos realizados seguem as condições normais do ",
+          "label": "modelo de preço",
+          "href": "/blog/modelo-de-preco-techway",
+          "after": "."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quer acompanhar as oportunidades que chegam pelo WhatsApp sem precisar lembrar de tudo sozinho?"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "WhatsApp — Política de mensagens do WhatsApp Business",
+        "url": "https://business.whatsapp.com/policy?lang=pt_BR"
+      },
+      {
+        "title": "Techway — 7 formas de recuperar aquele cliente que sumiu",
+        "url": "https://www.instagram.com/p/DhQH2VWEZcg/"
+      }
+    ],
+    "related": [
+      {
+        "slug": "etiquetas-whatsapp-business",
+        "title": "Etiquetas no WhatsApp Business: 5 formas de organizar seus clientes"
+      },
+      {
+        "slug": "como-automatizar-atendimento-whatsapp",
+        "title": "Como automatizar o atendimento pelo WhatsApp: guia para pequenos negócios"
+      },
+      {
+        "slug": "agendamento-automatico-whatsapp",
+        "title": "Agendamento automático pelo WhatsApp: como funciona e como implantar"
+      },
+      {
+        "slug": "modelo-de-preco-techway",
+        "title": "Quanto custa a Techway? Entenda nosso modelo de preço"
+      }
+    ],
+    "cta": {
+      "text": "Conheça o atendimento da Techway",
+      "link": "/?origem=blog%2Fcomo-recuperar-clientes-whatsapp#solucoes"
+    },
+    "tags": [
+      "WhatsApp",
+      "Follow-up",
+      "Atendimento"
+    ]
+  },
+  {
+    "slug": "teste-cliente-oculto-atendimento-whatsapp",
+    "title": "Cliente oculto: 6 testes para descobrir onde seu atendimento perde oportunidades",
+    "subtitle": "Faça o caminho de quem chega pela primeira vez ao seu negócio e encontre pontos de melhoria, da pesquisa no Google à conversa no WhatsApp.",
+    "seoTitle": "Cliente oculto: 6 testes de atendimento pelo WhatsApp | Techway",
+    "metaDescription": "Teste sua empresa como se fosse um cliente. Use seis etapas para avaliar descoberta, caminho de compra, resposta, alternativas e retomada no WhatsApp.",
+    "author": "Equipe TECHWAY",
+    "date": "2027-01-01",
+    "layout": "editorial",
+    "featuredImage": "/blog-teste-cliente-oculto-atendimento-whatsapp.webp",
+    "featuredImageAlt": "Ilustração de pessoa avaliando a jornada de compra com lupa, mensagens, carrinho e checklist.",
+    "featuredImageWidth": 1600,
+    "featuredImageHeight": 900,
+    "content": {
+      "introduction": "",
+      "introductionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Você compraria da sua própria empresa?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Um teste de cliente oculto simula a experiência de alguém que ainda não conhece seu negócio. Você percorre o caminho de descoberta, tenta entender a oferta, inicia o atendimento e observa onde fica difícil avançar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dá pra fazer uma versão simples por conta própria, sem contratar uma consultoria. O objetivo não é pegar alguém no erro. É entender o processo de ponta a ponta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se puder, peça a uma pessoa de confiança para realizar o teste. Combine com a equipe que haverá uma avaliação de processo, sem identificar o horário exato. Use pedidos de teste claramente delimitados, não confirme compras ou reservas fictícias em produção e não exponha conversas reais."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Teste 1. É fácil encontrar sua empresa?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Peça que a pessoa procure seu negócio pelo nome e também por termos comuns do que você vende, no Google e no Instagram."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ela encontrou o perfil certo? O endereço, o horário e o telefone são atuais? Anote quais caminhos apareceram e em quais foi difícil encontrar informações. Não presuma que a posição nos resultados é igual para todo mundo: ela pode variar com local e histórico."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Se travou aqui:** revise o perfil comercial, as informações básicas e a forma como apresenta o negócio."
+            }
+          ]
+        },
+        {
+          "title": "Teste 2. Achou, mas entendeu o que você vende?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Entre no perfil como alguém que nunca ouviu falar da empresa. Em poucos minutos, a pessoa consegue explicar quais produtos ou serviços são oferecidos, para quem e como funcionam?"
+            },
+            {
+              "type": "paragraph",
+              "text": "**Se travou aqui:** organize a descrição, os destaques, os exemplos de serviços e as perguntas comuns. Deixe a oferta clara antes de pedir que o cliente chame no WhatsApp."
+            }
+          ]
+        },
+        {
+          "title": "Teste 3. Gostou. E agora, como compra?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Tente descobrir onde pedir um orçamento, comprar ou agendar. Conte o número de etapas necessárias para chegar à conversa. Teste o link publicado no perfil e verifique se abre o contato certo."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Se travou aqui:** elimine instruções desnecessárias, links quebrados, números antigos e caminhos que levam a uma página sem a próxima ação."
+            }
+          ]
+        },
+        {
+          "title": "Teste 4. A resposta é rápida e também útil?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Envie, no cenário de teste, uma pergunta simples com duas necessidades:"
+            },
+            {
+              "type": "quote",
+              "text": "“Qual o valor e o que está incluso?”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Anote o tempo até a primeira resposta e até uma resposta útil. Uma saudação automática pode chegar em segundos sem esclarecer nenhuma dúvida. Veja se a empresa respondeu ao preço e ao que está incluído ou se pediu apenas as informações realmente necessárias para elaborar um orçamento."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Se travou aqui:** organize as respostas recorrentes, mantenha informações atualizadas e deixe claro quem consegue resolver cada tipo de pedido."
+            }
+          ]
+        },
+        {
+          "title": "Teste 5. O atendimento ajuda o cliente a avançar?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Depois de receber uma opção, faça uma pergunta de continuidade:"
+            },
+            {
+              "type": "quote",
+              "text": "“Esse prazo não funciona pra mim. Tem outra opção?”"
+            },
+            {
+              "type": "paragraph",
+              "text": "Avalie se o atendimento oferece uma alternativa real, explica o que pode fazer ou encaminha para alguém capaz de decidir. Não avalie como falha uma indisponibilidade legítima; avalie o que acontece depois dela."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Se travou aqui:** prepare alternativas e regras de encaminhamento. Em negócios com horários, vale avaliar se as informações vêm de uma agenda atualizada."
+            }
+          ]
+        },
+        {
+          "title": "Teste 6. O que acontece quando a conversa para?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Faça uma pausa natural no cenário de teste após receber as opções. Se a empresa retomar, verifique se a mensagem considera o que foi conversado e oferece uma próxima ação. Não trate a ausência de follow-up como falha automática: em alguns contextos, deixar a pessoa tranquila é a decisão certa."
+            },
+            {
+              "type": "paragraph",
+              "text": "**Se travou aqui:** revise os critérios de retomada e os casos em que não vale insistir."
+            }
+          ]
+        },
+        {
+          "title": "Uma ficha simples pra fazer o teste",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para cada etapa, registre cinco coisas:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Etapa:** descoberta, oferta, caminho de compra, resposta, alternativa ou retomada.",
+                "**Resultado:** passou, precisa ajustar ou não se aplica.",
+                "**Evidência:** descrição objetiva do que ocorreu, sem dados pessoais de clientes.",
+                "**Próximo ajuste:** o que precisa mudar.",
+                "**Responsável e data:** quem vai resolver e quando será testado de novo."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Exemplo fictício: “Caminho de compra | precisa ajustar | link do perfil aponta para telefone antigo | atualizar link | responsável pela conta, até sexta”."
+            },
+            {
+              "type": "paragraph",
+              "text": "Não precisa criar uma pontuação complicada. Escolha os dois problemas que mais dificultaram a experiência, corrija e repita o mesmo cenário. Um teste é uma amostra, não uma medição confiável de toda a operação ou de todas as vendas."
+            }
+          ]
+        },
+        {
+          "title": "Onde o seu negócio precisa de ajuda?",
+          "text": "",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Se o problema apareceu antes do WhatsApp, talvez seja melhor arrumar a maneira como o cliente encontra e entende a empresa. Se surgiu depois, olhe para a qualidade e a organização do atendimento."
+            },
+            {
+              "type": "paragraph-link",
+              "before": "Métodos de cliente oculto também são usados pelo ",
+              "label": "Sebrae para avaliar canais de atendimento",
+              "href": "https://ms.loja.sebrae.com.br/cliente-oculto-76758",
+              "after": ". Esta é uma adaptação prática da Techway para o pequeno negócio."
+            }
+          ]
+        }
+      ],
+      "conclusion": "",
+      "conclusionBlocks": [
+        {
+          "type": "paragraph-link",
+          "before": "Quando a dificuldade estiver nas tarefas que chegam pelo WhatsApp, nosso ",
+          "label": "guia de automação de atendimento",
+          "href": "/blog/como-automatizar-atendimento-whatsapp",
+          "after": " ajuda a escolher o que automatizar e o que manter com uma pessoa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Descobriu onde o atendimento trava?"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "title": "Sebrae/SENAI — Cliente oculto",
+        "url": "https://ms.loja.sebrae.com.br/cliente-oculto-76758"
+      },
+      {
+        "title": "Techway — Comprar de você dá trabalho? Seis testes de cliente oculto",
+        "url": "https://www.instagram.com/p/DhiJjQ3oFtH/"
+      }
+    ],
+    "related": [
+      {
+        "slug": "como-automatizar-atendimento-whatsapp",
+        "title": "Como automatizar o atendimento pelo WhatsApp: guia para pequenos negócios"
+      },
+      {
+        "slug": "etiquetas-whatsapp-business",
+        "title": "Etiquetas no WhatsApp Business: 5 formas de organizar seus clientes"
+      },
+      {
+        "slug": "como-recuperar-clientes-whatsapp",
+        "title": "Cliente sumiu no WhatsApp? 7 formas de retomar a conversa sem insistir"
+      },
+      {
+        "slug": "cuidar-do-cliente-ou-do-negocio",
+        "title": "Cuidar do cliente ou do negócio? O dilema de quem empreende sozinho"
+      }
+    ],
+    "cta": {
+      "text": "Vamos conversar sobre o próximo passo",
+      "link": "/?origem=blog%2Fteste-cliente-oculto-atendimento-whatsapp#solucoes"
+    },
+    "tags": [
+      "Cliente oculto",
+      "Experiência do cliente",
+      "Atendimento"
     ]
   }
 ]
