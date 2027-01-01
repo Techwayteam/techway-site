@@ -13,7 +13,7 @@ async function main(){
   for(const viewport of [{id:'desktop',width:1440,height:900},{id:'mobile',width:390,height:844}]){
    const page=await browser.newPage({viewport:{width:viewport.width,height:viewport.height},deviceScaleFactor:1});
    await page.emulateMedia({reducedMotion:'reduce'});
-   for(const item of [{url:'/',name:'home'}, {url:'/atendimento-agendamentos-whatsapp',name:'solucao'}, {url:'/blog',name:'blog'},{url:'/blog/'+posts[0].slug,name:'artigo'}, ...posts.filter(p=>['como-automatizar-atendimento-whatsapp','agendamento-automatico-whatsapp','chatbot-ou-agente-de-ia-whatsapp','agenda-para-salao-de-beleza','como-treinar-ia-atendimento-empresa','como-evitar-conflitos-agendamento','quanto-custa-automatizar-atendimento','calculadora-retorno-automacao','modelo-de-preco-techway'].includes(p.slug)).map(p=>({url:'/blog/'+p.slug,name:'artigo-'+p.slug}))]){
+   for(const item of [{url:'/',name:'home'}, {url:'/atendimento-agendamentos-whatsapp',name:'solucao'}, {url:'/blog',name:'blog'},{url:'/blog/'+posts[0].slug,name:'artigo'}, ...posts.filter(p=>['como-automatizar-atendimento-whatsapp','agendamento-automatico-whatsapp','chatbot-ou-agente-de-ia-whatsapp','agenda-para-salao-de-beleza','como-treinar-ia-atendimento-empresa','como-evitar-conflitos-agendamento','quanto-custa-automatizar-atendimento','calculadora-retorno-automacao','modelo-de-preco-techway','etiquetas-whatsapp-business','como-recuperar-clientes-whatsapp','teste-cliente-oculto-atendimento-whatsapp'].includes(p.slug)).map(p=>({url:'/blog/'+p.slug,name:'artigo-'+p.slug}))]){
     await page.goto(base+item.url,{waitUntil:'domcontentloaded'});
     await page.evaluate(()=>document.fonts.ready);
     if(item.name==='home'){
@@ -32,6 +32,16 @@ async function main(){
       assert(rect&&rect.x>=-1&&rect.x+rect.width<=viewport.width+1,'Hero vetorial fora do viewport');
     }
     await page.locator('.tw-revamp > header img').evaluate(logo=>logo.decode());
+    const editorialPost=posts.find(p=>item.url==='/blog/'+p.slug && p.featuredImage.startsWith('/blog-'));
+    if(editorialPost) {
+      const cover=page.locator('article > figure img');
+      await cover.evaluate(img=>img.decode());
+      const actual=await cover.evaluate(img=>({source:img.currentSrc,width:img.naturalWidth,alt:img.alt}));
+      assert(actual.width>0 && actual.alt===editorialPost.featuredImageAlt,'Capa editorial inválida: '+item.url);
+      assert(variants[editorialPost.featuredImage].some(v=>actual.source.endsWith('/media/optimized/'+v.file)),'Variante responsiva não carregada: '+item.url);
+      assert.equal(await page.locator('article section h2').count(),editorialPost.content.sections.length,'Seções incompletas: '+item.url);
+      console.log('PASS artigo novo: capa, alt, variante e seções '+item.url+' '+viewport.id);
+    }
     const metrics=await page.evaluate(()=>{
       const a=document.querySelector('article > header');
       const h=document.querySelector('.tw-revamp > header');

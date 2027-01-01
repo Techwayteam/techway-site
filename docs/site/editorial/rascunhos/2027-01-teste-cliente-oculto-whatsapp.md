@@ -1,10 +1,10 @@
 # Cliente oculto: 6 testes para descobrir onde seu atendimento perde oportunidades
 
-**Status:** rascunho para revisão do fundador. Sem publicação no site.  
+**Status:** copy aprovada pelo fundador em 01/01/2027; integrada à entrega PR #36, publicação sujeita ao resultado de CI/deploy.
 **Slug proposto:** `teste-cliente-oculto-atendimento-whatsapp`  
 **SEO title:** Cliente oculto: 6 testes de atendimento pelo WhatsApp | Techway  
 **Meta description:** Teste sua empresa como se fosse um cliente. Use seis etapas para avaliar descoberta, caminho de compra, resposta, alternativas e retomada no WhatsApp.  
-**Autor:** Equipe TECHWAY. Data de publicação a definir no aceite.  
+**Autor:** Equipe TECHWAY. Data de publicação: 01/01/2027.
 **Tema:** Rotina e crescimento.  
 **Intenção:** diagnóstico prático da experiência de compra, distinto do guia de implantação de IA e da futura pauta sobre indicadores contínuos.  
 **Origem:** [carrossel Techway de 29/12](https://www.instagram.com/p/DhiJjQ3oFtH/).

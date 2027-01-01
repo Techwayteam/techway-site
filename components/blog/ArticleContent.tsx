@@ -33,7 +33,8 @@ export default function ArticleContent({ blocks }: { blocks: ContentBlock[] }) {
       {blocks.map((block, index) => {
         if (block.type === 'paragraph-link') {
           const internal = /^\/(?:blog\/[a-z0-9-]+|atendimento-agendamentos-whatsapp)$/.test(block.href);
-          const external = /^https:\/\/faq\.whatsapp\.com\//.test(block.href);
+          const external = /^https:\/\/faq\.whatsapp\.com\//.test(block.href) ||
+            ['https://business.whatsapp.com/policy?lang=pt_BR', 'https://ms.loja.sebrae.com.br/cliente-oculto-76758'].includes(block.href);
           return (
             <p key={index} className="article-paragraph mb-5">
               <Emphasis text={block.before} />

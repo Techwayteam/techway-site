@@ -1,10 +1,10 @@
 # Etiquetas no WhatsApp Business: 5 formas de organizar seus clientes
 
-**Status:** rascunho para revisão do fundador. Sem publicação no site.  
+**Status:** copy aprovada pelo fundador em 01/01/2027; integrada à entrega PR #36, publicação sujeita ao resultado de CI/deploy.
 **Slug proposto:** `etiquetas-whatsapp-business`  
 **SEO title:** Etiquetas no WhatsApp Business: como organizar clientes | Techway  
 **Meta description:** Aprenda a criar etiquetas no WhatsApp Business e organize seus clientes por atendimento, etapa da venda, relacionamento, interesse e origem.  
-**Autor:** Equipe TECHWAY. Data de publicação a definir no aceite.  
+**Autor:** Equipe TECHWAY. Data de publicação: 01/01/2027.
 **Tema:** Atendimento e inteligência artificial.  
 **Intenção:** tutorial de organização de conversas, distinto do guia de automação.  
 **Origem:** [carrossel Techway de 26/12](https://www.instagram.com/p/DhabQmclGiW/).

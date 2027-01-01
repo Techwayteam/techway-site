@@ -1,10 +1,10 @@
 # Cliente sumiu no WhatsApp? 7 formas de retomar a conversa sem insistir
 
-**Status:** rascunho para revisão do fundador. Sem publicação no site.  
+**Status:** copy aprovada pelo fundador em 01/01/2027; integrada à entrega PR #36, publicação sujeita ao resultado de CI/deploy.
 **Slug proposto:** `como-recuperar-clientes-whatsapp`  
 **SEO title:** Como recuperar clientes que sumiram no WhatsApp | Techway  
 **Meta description:** Veja sete situações e mensagens de follow-up para retomar clientes no WhatsApp, esclarecer dúvidas, respeitar o tempo de resposta e saber quando parar.  
-**Autor:** Equipe TECHWAY. Data de publicação a definir no aceite.  
+**Autor:** Equipe TECHWAY. Data de publicação: 01/01/2027.
 **Tema:** Atendimento e inteligência artificial.  
 **Intenção:** exemplos de retomada de atendimento e orçamento; consolida a pauta B04 para evitar duplicidade.  
 **Origem:** [carrossel Techway de 22/12](https://www.instagram.com/p/DhQH2VWEZcg/).
