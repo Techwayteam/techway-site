@@ -51,7 +51,27 @@ async function main() {
       const wa=page.locator('[data-contact-cta="flutuante"]')
       const b=await banner.boundingBox(), w=await wa.boundingBox()
       assert(b&&w&&b.x>=0&&b.x+b.width<=viewport.width&&b.y>=0&&b.y+b.height<=viewport.height,'Consentimento fora da tela')
-      assert(b.x+b.width<=w.x || b.y+b.height<=w.y, 'Banner bloqueia CTA flutuante')
+      const overlaps = (a,c) => a.x < c.x+c.width && a.x+a.width > c.x && a.y < c.y+c.height && a.y+a.height > c.y
+      assert(!overlaps(b,w), 'Banner bloqueia CTA flutuante')
+      if (label !== 'compact') {
+        const primary=page.locator('a[data-contact-cta="hero"]')
+        const p=await primary.boundingBox()
+        assert(p&&p.x>=0&&p.x+p.width<=viewport.width&&p.y>=0&&p.y+p.height<=viewport.height,'CTA principal deve estar todo visível em '+label)
+        assert(!overlaps(b,p),'Banner cobre CTA principal da hero em '+label)
+        assert(await primary.evaluate(e=>{
+          const r=e.getBoundingClientRect()
+          const hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)
+          return hit===e || (hit&&e.contains(hit))
+        }),'CTA principal obstruído por outro elemento em '+label)
+      }
+      // A caixa é não modal: roda do mouse/touchpad no conteúdo continua rolando a página.
+      await page.mouse.move(Math.floor(viewport.width/2),200)
+      await page.mouse.wheel(0,600)
+      await page.waitForFunction(()=>window.scrollY>200)
+      const scrolled=await banner.boundingBox()
+      assert(scrolled&&Math.abs(scrolled.y-b.y)<=1,'Banner não permanece fixo durante scroll')
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}))
+      await page.waitForFunction(()=>window.scrollY===0)
       for (const test of ['analytics-reject','analytics-accept']) {
         const rect=await page.getByTestId(test).boundingBox()
         assert(rect&&rect.height>=44,'Ação de consentimento pequena')
@@ -115,7 +135,7 @@ async function main() {
       await assertNotTracking(page)
       assert.deepEqual(analyticsRequests,[],'QA tentou enviar tráfego a Google')
       await context.close()
-      console.log('PASS ' + label + ': layout, recusa/aceite, persistência, clique, revogação, zero tráfego')
+      console.log('PASS ' + label + ': layout, CTA principal/flutuante livres, scroll, recusa/aceite, persistência, clique, revogação, zero tráfego')
     }
     // Real Next SPA navigation: blog, article and return with the existing editorial CTA code.
     const {context,analyticsRequests}=await isolated(browser,{width:1440,height:900})
