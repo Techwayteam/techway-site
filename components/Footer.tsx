@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import useContactPage from '../hooks/useContactPage';
 import WhatsAppLink from './WhatsAppLink';
+import { AnalyticsPreferencesButton } from './AnalyticsConsent';
 
 interface FooterProps {
   className?: string;
@@ -63,6 +64,8 @@ const Footer: React.FC<FooterProps> = ({ className = '' }) => {
           <Link href="/privacidade" className="hover:text-blue-400 transition-colors duration-300">
             Política de Privacidade
           </Link>
+          {' '}
+          <AnalyticsPreferencesButton className="tw-analytics-preferences" />
         </p>
       </div>
     </footer>

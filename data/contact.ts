@@ -27,6 +27,8 @@ const ALLOWED_BLOG_ORIGINS = new Set([
   'blog/teste-cliente-oculto-atendimento-whatsapp',
 ])
 
+export const isKnownBlogOrigin = (value: string): boolean => ALLOWED_BLOG_ORIGINS.has(value)
+
 const normalizeContactCode = (value: string): string =>
   value
     .normalize('NFD')

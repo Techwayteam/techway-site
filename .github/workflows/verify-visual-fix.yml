@@ -52,6 +52,19 @@ jobs:
           curl -fsS http://127.0.0.1:4173/ >/dev/null
           NODE_PATH=/tmp/techway-browser/node_modules node scripts/verify-browser-attribution.cjs
           NODE_PATH=/tmp/techway-browser/node_modules node scripts/capture-visual-fix.cjs
+      - name: Verify consent and GA4 event contract (no external traffic)
+        shell: bash
+        run: |
+          set -euo pipefail
+          NEXT_PUBLIC_ANALYTICS_TEST=1 npm run dev -- --hostname 127.0.0.1 --port 4174 >/tmp/techway-analytics.log 2>&1 &
+          PID=$!
+          trap 'kill "$PID" 2>/dev/null || true; tail -n 40 /tmp/techway-analytics.log' EXIT
+          for i in $(seq 1 90); do
+            if curl -fsS http://127.0.0.1:4174/ >/dev/null 2>&1; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:4174/ >/dev/null
+          NODE_PATH=/tmp/techway-browser/node_modules node scripts/verify-analytics-consent.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
