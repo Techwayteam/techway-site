@@ -117,7 +117,7 @@ const TermosDeUso: React.FC = (): JSX.Element => {
               message="Olá! Vi o site de vocês e tenho dúvidas sobre os termos de uso."
               page="termos"
               cta="duvidas"
-              className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-lg text-lg transition duration-300"
+              className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg text-lg transition duration-300"
             >
               Fale Conosco
             </WhatsAppLink>

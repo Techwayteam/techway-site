@@ -1,5 +1,8 @@
 # Progresso
 
+**01/01/2027 — imagens e contraste, candidato separado da produção.** Export com variantes estáticas para 19 imagens, contraste revisado no mobile e desktop, e verificação de 13 artigos/16 URLs/48 CTAs. [Critérios, medições e limites do teste](evidence/2027-01-01-imagens-contraste.md).
+
+
 ## Retirada da landing legada — 01/01/2027
 
 D041 resolve DN005: fundador autorizou remover a jornada de descoberta por tema `/din_page` e suas variantes. Retirada da fonte, dados específicos, tipo, assets exclusivos e tratamento legado de origem; retirada do sitemap, guardas de build e smoke adaptadas para exigir ausência do export, links legados e HTTP 404 de quatro aliases. Home, solução, 13 artigos, preços e simulador preservados. Validação de CI e publicação a conferir pelo PR e pelo workflow de Pages; o Google pode manter URL histórica até recrawlear.

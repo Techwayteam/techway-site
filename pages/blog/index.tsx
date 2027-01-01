@@ -1,6 +1,6 @@
 import Head from 'next/head';
 import Link from 'next/link';
-import Image from 'next/image';
+import StaticImage from '../../components/StaticImage';
 import { GetStaticProps } from 'next';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -59,11 +59,11 @@ const BlogHome: React.FC<BlogProps> = ({ posts }) => {
               {posts.map((post) => (
                 <Link href={`/blog/${post.slug}`} key={post.slug} className="tw-blog-card group">
                   <div className="tw-blog-card-media">
-                    <Image
+                    <StaticImage
                       src={post.featuredImage}
                       alt={post.featuredImageAlt || post.title}
                       fill
-                      sizes="(max-width: 720px) calc(100vw - 32px), (max-width: 1100px) 50vw, 360px"
+                      sizes="(max-width: 690px) calc(100vw - 32px), (max-width: 1020px) 48vw, 360px"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>

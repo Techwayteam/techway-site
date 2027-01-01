@@ -1,4 +1,4 @@
-import Image from "next/image"
+import StaticImage from "./StaticImage"
 import useContactPage from "../hooks/useContactPage"
 import WhatsAppLink from "./WhatsAppLink"
 
@@ -41,9 +41,10 @@ export default function Testimonials() {
           {testimonials.map((testimonial) => (
             <figure key={testimonial.name} className="flex h-full flex-col rounded-2xl border border-gray-700 bg-gray-900 p-7">
               <div className="flex items-center gap-4">
-                <Image
+                <StaticImage
                   src={testimonial.image}
                   alt={`Logo da ${testimonial.company}`}
+                  sizes="64px"
                   width={64}
                   height={64}
                   className="h-16 w-16 rounded-full object-cover"

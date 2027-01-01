@@ -1,3 +1,5 @@
+import { staticImageAt } from "./StaticImage";
+
 /** Ilustração vetorial da hero. O agendamento é um exemplo, não um registro. */
 export default function HeroScene() {
   return <div className="tw-hero-stage" role="img" aria-label="Exemplo ilustrativo: uma cliente pede um horário, a atendente agenda e o Tech informa a dona do negócio.">
@@ -41,13 +43,13 @@ export default function HeroScene() {
       </g>
       <g transform="translate(264 161) rotate(5 122 34)" filter="url(#hs-shade)">
         <path d="M15 0H232Q247 0 247 16V54Q247 69 231 69H216l1 10-21-10H16Q0 69 0 53V16Q0 0 15 0Z" fill="#164ff0"/>
-        <g transform="translate(32 33)"><circle r="22" fill="#b6d1ff"/><image x="-20" y="-20" width="40" height="40" href="/illustrations/agentes/luluzinha.jpg" clipPath="url(#hs-lu)" preserveAspectRatio="xMidYMid slice"/></g>
+        <g transform="translate(32 33)"><circle r="22" fill="#b6d1ff"/><image x="-20" y="-20" width="40" height="40" href={staticImageAt("/illustrations/agentes/luluzinha.jpg", 128)} clipPath="url(#hs-lu)" preserveAspectRatio="xMidYMid slice"/></g>
         <text x="65" y="28" fill="#e4ecff" fontSize="10" fontWeight="700" letterSpacing="1.3">SEU ATENDENTE</text>
         <text x="65" y="51" fill="white" fontSize="19" fontWeight="650" letterSpacing="-.5">Pronto, agendei!</text>
       </g>
       <g transform="translate(224 403) rotate(2 130 36)" filter="url(#hs-shade)">
         <rect width="284" height="68" rx="17" fill="#17355f"/>
-        <g transform="translate(34 34)"><circle r="22" fill="#81abff"/><image x="-20" y="-20" width="40" height="40" href="/illustrations/agentes/tech.webp" clipPath="url(#hs-tech)" preserveAspectRatio="xMidYMid slice"/></g>
+        <g transform="translate(34 34)"><circle r="22" fill="#81abff"/><image x="-20" y="-20" width="40" height="40" href={staticImageAt("/illustrations/agentes/tech.webp", 128)} clipPath="url(#hs-tech)" preserveAspectRatio="xMidYMid slice"/></g>
         <text x="69" y="26" fill="#b4cdff" fontSize="10" fontWeight="750" letterSpacing="1.4">TECH  /  PARA VOCÊ</text>
         <text x="69" y="49" fill="white" fontSize="17" fontWeight="600" letterSpacing="-.45">Novo horário na agenda.</text>
       </g>
