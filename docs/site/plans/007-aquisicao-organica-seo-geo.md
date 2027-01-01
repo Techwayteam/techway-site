@@ -1,5 +1,7 @@
 # Aquisição orgânica — mapa temático e baseline (25/11/2026 BRT)
 
+**Atualização 01/01/2027 (D041):** DN005 resolvida pelo fundador. A jornada `/din_page` será removida integralmente, sem redirecionamento; a publicação deve devolver HTTP 404 para ambas variantes e aliases. Sitemap previsto: 16 URLs (home, solução, blog e 13 artigos). As evidências anteriores abaixo são históricas.
+
 **Atualização 31/12/2026:** A/G, D/V e F/O/R/T estão publicados e os 12 artigos integram a listagem. A auditoria de 31/12 confirmou a indexação das 15 URLs prioritárias (home, blog, serviço e artigos). /din_page continua a exigir decisão DN005. Caso C e guia I permanecem em backlog. O estado e os números anteriores abaixo são checkpoints históricos.
 
 **Janeiro — ordem aprovada:** P0 reconciliar oferta, funcionalidades, FAQ, condições, CTAs, compatibilidade legada, medição e QA; P1 organizar os grupos de conhecimento e links; P1 expandir artigos seletivamente; P2 conectar Instagram ao blog; revisar resultados em janela comparável. Atualização da oferta em T026, com decisão D038: retirar Early Access como programa separado e posicionar Techway como parceira estratégica. Não publicar automaticamente.
