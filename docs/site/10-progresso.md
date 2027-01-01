@@ -1,5 +1,10 @@
 # Progresso
 
+## Retirada da landing legada — 01/01/2027
+
+D041 resolve DN005: fundador autorizou remover a jornada de descoberta por tema `/din_page` e suas variantes. Retirada da fonte, dados específicos, tipo, assets exclusivos e tratamento legado de origem; retirada do sitemap, guardas de build e smoke adaptadas para exigir ausência do export, links legados e HTTP 404 de quatro aliases. Home, solução, 13 artigos, preços e simulador preservados. Validação de CI e publicação a conferir pelo PR e pelo workflow de Pages; o Google pode manter URL histórica até recrawlear.
+
+
 ## Modelo comercial e simulador — 31/12/2026 (prévia, aguardando aceite)
 
 Frente isolada `feature/modelo-comercial-site-20261231` sobre a main `47c44c0`, D040. Seção `#precos` compartilhada na home (após depoimentos e parceria, antes de FAQ) e página de serviço, com modelo atual por conexão, atendimento qualificado e nova reserva, implantação R$ 0 nas condições atuais e cenários mensais ilustrativos de R$ 100/155/260. FAQs compatíveis. Componente de cálculo em centavos, simulador de investimento/ROI com dados apenas locais e novo artigo `modelo-de-preco-techway` (CTA atribuído, sitemap e links internos); artigo educativo `quanto-custa-automatizar-atendimento` mantido byte a byte no JSON. Não implica faturamento ativo, não muda bot, prompts, dados, regras, heroes ou CTAs existentes.

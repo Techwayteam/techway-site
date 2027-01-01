@@ -1,5 +1,7 @@
 # T021 — alinhar blog, oferta e origem comercial
 
+**Atualização 01/01/2027 (D041):** a jornada editorial vigente foi publicada e todos os 13 artigos têm CTAs atribuídos para a home. O fundador resolveu DN005 e autorizou retirar `/din_page` integralmente em uma entrega separada. A ficha abaixo preserva os critérios históricos.
+
 Estado: **em_execucao** (implementação em `feat/t021-blog-oferta-origem`, sem publicação; validação de build e navegador pendente). Prioridade: P0. Responsável: aquisição + implementação.
 Revisores: editorial/comercial e QA. Plano:
 `../plans/005-primeiro-lead-e-cliente.md`. Dependências: destino da home T010;

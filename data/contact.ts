@@ -42,11 +42,6 @@ export const getContactPage = (asPath: string): string => {
     const origem = url.searchParams.get('origem')
     return origem && ALLOWED_BLOG_ORIGINS.has(origem) ? origem : 'home'
   }
-  if (path === '/din_page') {
-    return url.searchParams.get('variant') === 'improvisation'
-      ? 'landing-improvisation'
-      : 'landing-default'
-  }
 
   return normalizeContactCode(path)
 }

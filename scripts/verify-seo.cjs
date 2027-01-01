@@ -35,7 +35,7 @@ function inspect(route) {
   return { html, head, meta, title: decode(titles[0][1]) };
 }
 
-for (const route of ['/', '/atendimento-agendamentos-whatsapp', '/din_page', '/termos', '/privacidade']) {
+for (const route of ['/', '/atendimento-agendamentos-whatsapp', '/termos', '/privacidade']) {
   const page = inspect(route);
   if (route === '/termos' || route === '/privacidade') {
     assert.equal(page.meta('og:url'), absolute(route));
@@ -172,7 +172,7 @@ for (const [route, post] of [['/blog', null], ...posts.map(post => [`/blog/${pos
 
 const sitemap = fs.readFileSync(path.join(output, 'sitemap.xml'), 'utf8');
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => decode(match[1]));
-const expected = ['/', '/atendimento-agendamentos-whatsapp', '/blog', '/din_page', ...posts.map(post => `/blog/${post.slug}`)].map(absolute);
+const expected = ['/', '/atendimento-agendamentos-whatsapp', '/blog', ...posts.map(post => `/blog/${post.slug}`)].map(absolute);
 assert.deepEqual(urls, expected);
 assert.equal(new Set(urls).size, urls.length);
 assert(!sitemap.includes('<lastmod>'), 'Sem data de revisão confiável, omitir lastmod');
@@ -181,6 +181,11 @@ assert(robots.includes('User-agent: *\nAllow: /'));
 assert(!robots.includes('Disallow:'));
 assert(robots.includes(`Sitemap: ${site.origin}/sitemap.xml`));
 assert(fs.existsSync(path.join(output, '404.html')));
+assert(!fs.existsSync(path.join(output, 'din_page.html')), 'Landing aposentada ainda exportada');
+assert(!fs.existsSync(path.join(output, 'din_page', 'index.html')), 'Landing aposentada ainda exportada como diretório');
+for (const route of results.map(result => result.route)) {
+  assert(!/href="(?:https:\/\/techway\.one)?\/din_page(?:[/?#.]|\")/i.test(read(route)), `Link legado em ${route}`);
+}
 
 const report = { result: 'passed', pages: results, sitemap: urls, robots: 'passed', unknownRouteFallback: '404.html exists; browser not tested' };
 if (process.argv[2]) fs.writeFileSync(path.resolve(process.argv[2]), JSON.stringify(report, null, 2) + '\n');

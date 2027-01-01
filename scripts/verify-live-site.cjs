@@ -54,7 +54,7 @@ async function verifyPublicSite() {
     'Canonical da solução divergente');
   assert(!/name="robots"[^>]*noindex/i.test(service.data), 'Nova página com noindex');
 
-  const expectedPaths = ['/', '/atendimento-agendamentos-whatsapp', '/blog', '/din_page', ...posts.map(p => '/blog/' + p.slug)];
+  const expectedPaths = ['/', '/atendimento-agendamentos-whatsapp', '/blog', ...posts.map(p => '/blog/' + p.slug)];
   const locs = [...sitemap.data.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
   const expectedLocs = expectedPaths.map(p => new URL(p, origin + '/').href);
   assert.deepEqual(locs, expectedLocs, 'Sitemap difere das URLs comerciais/editoriais previstas');
@@ -64,6 +64,16 @@ async function verifyPublicSite() {
   assert(blog.data.includes('Blog'), 'Listagem de blog fora do ar');
   assert(logo.response.headers.get('content-type')?.startsWith('image/'),
     'Logo oficial não servida como imagem');
+
+  // A jornada legada foi removida, não redirecionada ou bloqueada em robots.
+  const retired = ['/din_page', '/din_page?variant=improvisation', '/din_page.html', '/din_page/'];
+  for (const route of retired) {
+    const response = await fetch(new URL(route, origin + '/'), {
+      headers: { 'user-agent': 'TechwaySiteSmoke/1.0', 'cache-control': 'no-cache' },
+      redirect: 'follow', signal: AbortSignal.timeout(15000),
+    });
+    assert.equal(response.status, 404, `Rota legada ainda acessível: ${route} (HTTP ${response.status})`);
+  }
 
   // Teste limitado à resposta HTTP ao User-Agent. Não testa IPs reais de crawlers.
   const articles = await Promise.all(posts.map(p => read('/blog/' + p.slug)));
@@ -79,6 +89,7 @@ async function verifyPublicSite() {
     status: 'passed', origin,
     checked: [home.url, service.url, sitemap.url, robots.url, blog.url, logo.url, ...articles.map(a => a.url)],
     sitemapUrls: locs.length,
+    retiredRoutes: retired.map(path => ({ path, status: 404 })),
     publicOffer: 'atendimento personalizado + agendamentos + retomada + Tech gestor',
     structuredData: ['Organization', 'WebSite', 'Service'],
     oaiUserAgentHttp: 200,
