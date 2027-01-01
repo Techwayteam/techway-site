@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import Image from 'next/image';
+import StaticImage from './StaticImage';
 import Link from 'next/link';
 import { Menu, MessageCircle } from 'lucide-react';
 import { useRouter } from 'next/router';
@@ -41,11 +41,12 @@ export default function Header(): JSX.Element {
           className={useLightHeader ? "tw-brand-frame flex items-center" : "flex items-center"}
           aria-label="Techway — página inicial"
         >
-          <Image
+          <StaticImage
             src="/logo_techway_semslogan_transparent.png"
             alt="Logo oficial da Techway"
             width={120}
             height={40}
+            sizes={useLightHeader ? "120px" : "198px"}
             priority={isHome}
             className="h-8 w-auto"
           />

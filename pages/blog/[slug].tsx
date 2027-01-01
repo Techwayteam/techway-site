@@ -1,6 +1,6 @@
 import { GetStaticPaths, GetStaticProps } from 'next';
 import Head from 'next/head';
-import Image from 'next/image';
+import StaticImage from '../../components/StaticImage';
 import Link from 'next/link';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -94,12 +94,12 @@ const PostPage: React.FC<PostPageProps> = ({ post }) => {
           </header>
 
           <figure className={styles.cover}>
-            <Image
+            <StaticImage
               src={post.featuredImage}
               alt={post.featuredImageAlt || post.title}
               width={post.featuredImageWidth || coverSize?.width || 1600}
               height={post.featuredImageHeight || coverSize?.height || 900}
-              sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 896px) calc(100vw - 64px), 832px"
+              sizes="(max-width: 690px) calc(100vw - 40px), (max-width: 900px) calc(100vw - 64px), 836px"
               priority
             />
           </figure>
@@ -116,7 +116,7 @@ const PostPage: React.FC<PostPageProps> = ({ post }) => {
                 <h2 id={`section-${index}`} className={styles.sectionTitle}>{section.title}</h2>
                 {section.image && (
                   <figure className={styles.sectionImage}>
-                    <Image
+                    <StaticImage
                       src={section.image}
                       alt={section.imageDescription || section.title}
                       width={1024}

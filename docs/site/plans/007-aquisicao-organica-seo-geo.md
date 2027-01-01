@@ -1,5 +1,8 @@
 # Aquisição orgânica — mapa temático e baseline (25/11/2026 BRT)
 
+**01/01/2027 — P0 técnico:** controle da entrega de imagens e cores de textos pequenos (home, solução, blog e legais). [Resultado do candidato e protocolo pós-publicação](../evidence/2027-01-01-imagens-contraste.md). Atribuição T007 e novas pautas não fazem parte desta alteração.
+
+
 **Atualização 01/01/2027 (D041):** DN005 resolvida pelo fundador. A jornada `/din_page` será removida integralmente, sem redirecionamento; a publicação deve devolver HTTP 404 para ambas variantes e aliases. Sitemap previsto: 16 URLs (home, solução, blog e 13 artigos). As evidências anteriores abaixo são históricas.
 
 **Atualização 31/12/2026:** A/G, D/V e F/O/R/T estão publicados e os 12 artigos integram a listagem. A auditoria de 31/12 confirmou a indexação das 15 URLs prioritárias (home, blog, serviço e artigos). /din_page continua a exigir decisão DN005. Caso C e guia I permanecem em backlog. O estado e os números anteriores abaixo são checkpoints históricos.

@@ -1,5 +1,7 @@
 import { CalendarClock, Check, ClipboardList, ContactRound, MessageCircle, RefreshCw, UserRound, ChartNoAxesCombined, ShieldCheck } from "lucide-react"
 
+import StaticImage from "./StaticImage"
+
 const attendants = [
   { name: "Luluzinha", niche: "Salão Lu Galdino", note: "Em operação", image: "/illustrations/agentes/luluzinha.jpg", example: false },
   { name: "Bento", niche: "Gastronomia", note: "Exemplo ilustrativo", image: "/illustrations/agentes/bento-referencia.webp", example: true },
@@ -57,11 +59,10 @@ export default function AgentRoles() {
               {attendants.map(person => (
                 <figure key={person.name} className="min-w-0">
                   <div className="aspect-square overflow-hidden rounded-2xl border-2 border-white bg-white shadow-sm">
-                    {person.example ? (
-                      <div role="img" aria-label={`Retrato ilustrativo de ${person.name}`} className="h-full w-full bg-no-repeat" style={{ backgroundImage: `url(${person.image})`, backgroundSize: "244% auto", backgroundPosition: "13% 56%" }} />
-                    ) : (
-                      <img src={person.image} alt="Retrato oficial da Luluzinha" width={700} height={700} loading="lazy" className="h-full w-full object-cover" />
-                    )}
+                    <StaticImage src={person.image}
+                      alt={person.example ? `Retrato ilustrativo de ${person.name}` : "Retrato oficial da Luluzinha"}
+                      sizes="(max-width: 1023px) 29vw, 140px" width={280} height={280}
+                      className="h-full w-full object-cover" />
                   </div>
                   <figcaption className="mt-3 text-center">
                     <p className="text-sm font-extrabold text-[#102047] sm:text-base">{person.name}</p>
@@ -79,7 +80,7 @@ export default function AgentRoles() {
         <div className="grid gap-8 lg:grid-cols-[0.45fr_1fr] lg:items-center">
           <figure className="mx-auto w-full max-w-[270px] lg:max-w-none">
             <div className="overflow-hidden rounded-[24px] border-4 border-white bg-white shadow-md">
-              <img src="/illustrations/agentes/tech.webp" alt="Tech, personagem oficial da Techway, com headset e tablet" width={700} height={700} loading="lazy" className="aspect-square w-full object-cover" />
+              <StaticImage sizes="(max-width: 1023px) 270px, 320px" src="/illustrations/agentes/tech.webp" alt="Tech, personagem oficial da Techway, com headset e tablet" width={700} height={700} loading="lazy" className="aspect-square w-full object-cover" />
             </div>
             <figcaption className="mt-3 text-center">
               <p className="text-xl font-extrabold text-[#102047]">Tech</p>

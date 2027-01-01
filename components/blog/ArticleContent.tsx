@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import Image from 'next/image';
+import StaticImage from '../StaticImage';
 import Link from 'next/link';
 import ReplyComparison from './ReplyComparison';
 import AutomationRoiCalculator from './AutomationRoiCalculator';
@@ -47,7 +47,7 @@ export default function ArticleContent({ blocks }: { blocks: ContentBlock[] }) {
         if (block.type === 'image') {
           return (
             <figure key={index} className="my-8">
-              <Image src={block.src} alt={block.alt} width={block.width} height={block.height} sizes="(max-width: 896px) 100vw, 848px" className="w-full h-auto rounded-2xl" loading="lazy" />
+              <StaticImage src={block.src} alt={block.alt} width={block.width} height={block.height} sizes="(max-width: 896px) 100vw, 848px" className="w-full h-auto rounded-2xl" loading="lazy" />
               {block.caption && <figcaption className="mt-3 text-sm text-gray-600">{block.caption}</figcaption>}
             </figure>
           );

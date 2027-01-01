@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
 const posts = require('../data/blogPosts.json');
+const variants = require('../data/responsiveImages.json');
 const base = process.env.E2E_BASE_URL || 'http://127.0.0.1:4173';
 const dir = path.resolve(__dirname,'../artifacts/visual-fix');
 async function main(){
@@ -21,7 +22,7 @@ async function main(){
       assert.equal(await stage.locator('svg image').count(),2);
       for(const image of await stage.locator('svg image').all()){
         const href=await image.getAttribute('href');
-        assert(href?.startsWith('/illustrations/agentes/'),'Avatar da hero inválido');
+        assert(['luluzinha.jpg','tech.webp'].some(name=>variants['/illustrations/agentes/'+name].some(v=>href==='/media/optimized/'+v.file)),'Avatar da hero inválido');
         const asset=await page.request.get(base+href);
         assert(asset.ok(),'Avatar da hero não carregado: '+href);
       }
@@ -34,13 +35,13 @@ async function main(){
       const a=document.querySelector('article > header');
       const h=document.querySelector('.tw-revamp > header');
       return {overflow:document.documentElement.scrollWidth-window.innerWidth,
-        logo:h?.querySelector('img')?.getAttribute('src')||'',
+        logo:h?.querySelector('img')?.currentSrc||'',
         articleHeaderPosition:a?getComputedStyle(a).position:null,
         h1:document.querySelectorAll('h1').length};
     });
     assert(metrics.overflow<=1,'Overflow em '+item.name+' '+viewport.id+': '+metrics.overflow);
     assert.equal(metrics.h1,1,'Esperado um H1 em '+item.name);
-    assert(metrics.logo.includes('logo_techway_semslogan_transparent.png'),'Logo oficial não carregada');
+    assert(variants['/logo_techway_semslogan_transparent.png'].some(v=>metrics.logo.endsWith('/media/optimized/'+v.file)),'Logo oficial não carregada');
     if(item.name.startsWith('artigo')) assert.notEqual(metrics.articleHeaderPosition,'sticky','Cabeçalho do artigo não pode ser sticky');
     if(item.url==='/blog/calculadora-retorno-automacao') {
       assert.equal((await page.getByTestId('roi-monthly').innerText()).replaceAll('\u00a0',' '),'R$ 155,00');
