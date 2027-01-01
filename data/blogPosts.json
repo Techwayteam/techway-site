@@ -24,7 +24,20 @@
           "image": "/produtividade_colaboracao_tecnologia.webp"
         }
       ],
-      "conclusion": "Adotar ferramentas tecnológicas pode parecer desafiador no início. Imagine ter mais tempo para se concentrar no que realmente importa, com apoio nas tarefas repetitivas. A TECHWAY pode desenvolver soluções personalizadas para essa rotina. Comece pelo gargalo que você identificou e converse com a gente sobre o que pode ser implementado no seu negócio."
+      "conclusion": "Adotar ferramentas tecnológicas pode parecer desafiador no início. Imagine ter mais tempo para se concentrar no que realmente importa, com apoio nas tarefas repetitivas. A TECHWAY pode desenvolver soluções personalizadas para essa rotina. Comece pelo gargalo que você identificou e converse com a gente sobre o que pode ser implementado no seu negócio.",
+      "conclusionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Adotar ferramentas tecnológicas pode parecer desafiador no início. Imagine ter mais tempo para se concentrar no que realmente importa, com apoio nas tarefas repetitivas. A TECHWAY pode desenvolver soluções personalizadas para essa rotina. Comece pelo gargalo que você identificou e converse com a gente sobre o que pode ser implementado no seu negócio."
+        },
+        {
+          "type": "paragraph-link",
+          "before": "Se o WhatsApp toma boa parte da sua rotina, comece pelo nosso ",
+          "label": "guia de automação do atendimento pelo WhatsApp",
+          "href": "/blog/como-automatizar-atendimento-whatsapp",
+          "after": " para escolher uma tarefa concreta."
+        }
+      ]
     },
     "cta": {
       "text": "Veja como a IA no WhatsApp pode aliviar sua rotina",
@@ -39,6 +52,14 @@
       {
         "slug": "calculadora-retorno-automacao",
         "title": "Calculadora de retorno da automação de atendimento"
+      },
+      {
+        "slug": "automacao-de-tarefas-repetitivas",
+        "title": "Automação de Tarefas Repetitivas: Economize Tempo e Dinheiro"
+      },
+      {
+        "slug": "como-automatizar-atendimento-whatsapp",
+        "title": "Como automatizar o atendimento pelo WhatsApp: guia para pequenos negócios"
       }
     ]
   },
@@ -62,7 +83,20 @@
           "text": "As soluções da TECHWAY podem ser desenvolvidas e configuradas conforme o seu fluxo de trabalho. Imagine reduzir o esforço com relatórios manuais ou aprovações demoradas. Essas tarefas podem fazer parte de uma implantação personalizada, de acordo com os processos e sistemas do seu negócio, buscando reduzir retrabalho e melhorar a precisão das informações."
         }
       ],
-      "conclusion": "Automatizar tarefas repetitivas pode ajudar a aproveitar melhor seu tempo e seus recursos. O resultado depende da tarefa escolhida e de como a solução é implementada na sua rotina. Conte à TECHWAY o que você precisa automatizar para avaliarmos uma solução personalizada para o seu negócio."
+      "conclusion": "Automatizar tarefas repetitivas pode ajudar a aproveitar melhor seu tempo e seus recursos. O resultado depende da tarefa escolhida e de como a solução é implementada na sua rotina. Conte à TECHWAY o que você precisa automatizar para avaliarmos uma solução personalizada para o seu negócio.",
+      "conclusionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Automatizar tarefas repetitivas pode ajudar a aproveitar melhor seu tempo e seus recursos. O resultado depende da tarefa escolhida e de como a solução é implementada na sua rotina. Conte à TECHWAY o que você precisa automatizar para avaliarmos uma solução personalizada para o seu negócio."
+        },
+        {
+          "type": "paragraph-link",
+          "before": "Um bom ponto de partida é mapear as perguntas que se repetem no seu WhatsApp. Veja ",
+          "label": "como automatizar o atendimento pelo WhatsApp",
+          "href": "/blog/como-automatizar-atendimento-whatsapp",
+          "after": " sem perder o controle da conversa."
+        }
+      ]
     },
     "cta": {
       "text": "Veja o que um funcionário digital pode fazer no WhatsApp",
@@ -81,6 +115,14 @@
       {
         "slug": "calculadora-retorno-automacao",
         "title": "Calculadora de retorno da automação de atendimento"
+      },
+      {
+        "slug": "como-melhorar-sua-produtividade",
+        "title": "Como Melhorar sua Produtividade com Ferramentas Tecnológicas"
+      },
+      {
+        "slug": "como-automatizar-atendimento-whatsapp",
+        "title": "Como automatizar o atendimento pelo WhatsApp: guia para pequenos negócios"
       }
     ]
   },
@@ -115,7 +157,20 @@
           "image": "/liberdade_empresario.webp"
         }
       ],
-      "conclusion": "Se você sente que sua empresa depende de você pra tudo, talvez esteja na hora de mudar. Na Techway, você pode conversar sobre atendimento automático, follow-up e outras tarefas que deseja implementar no WhatsApp da sua empresa, com uma solução personalizada. A Techway quer ser sua parceira para construir essa solução e ajudar seu negócio a crescer. Bora destravar seu negócio?"
+      "conclusion": "Se você sente que sua empresa depende de você pra tudo, talvez esteja na hora de mudar. Na Techway, você pode conversar sobre atendimento automático, follow-up e outras tarefas que deseja implementar no WhatsApp da sua empresa, com uma solução personalizada. A Techway quer ser sua parceira para construir essa solução e ajudar seu negócio a crescer. Bora destravar seu negócio?",
+      "conclusionBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Se você sente que sua empresa depende de você pra tudo, talvez esteja na hora de mudar. Na Techway, você pode conversar sobre atendimento automático, follow-up e outras tarefas que deseja implementar no WhatsApp da sua empresa, com uma solução personalizada. A Techway quer ser sua parceira para construir essa solução e ajudar seu negócio a crescer. Bora destravar seu negócio?"
+        },
+        {
+          "type": "paragraph-link",
+          "before": "Se você quer organizar o atendimento sem deixar de participar das decisões, confira o ",
+          "label": "guia para automatizar o atendimento pelo WhatsApp",
+          "href": "/blog/como-automatizar-atendimento-whatsapp",
+          "after": " e escolha o que delegar primeiro."
+        }
+      ]
     },
     "cta": {
       "text": "Conheça o atendimento com IA para o seu negócio",
@@ -129,6 +184,10 @@
       {
         "slug": "como-automatizar-atendimento-whatsapp",
         "title": "Como automatizar o atendimento pelo WhatsApp: guia para pequenos negócios"
+      },
+      {
+        "slug": "automacao-de-tarefas-repetitivas",
+        "title": "Automação de Tarefas Repetitivas: Economize Tempo e Dinheiro"
       }
     ],
     "tags": [

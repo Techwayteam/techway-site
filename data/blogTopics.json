@@ -1,0 +1,43 @@
+[
+  {
+    "id": "atendimento",
+    "title": "Atendimento e inteligência artificial",
+    "description": "Do primeiro atendimento até escolher e preparar um agente para o seu negócio.",
+    "slugs": [
+      "como-automatizar-atendimento-whatsapp",
+      "atendimento-ia-alem-respostas-automaticas",
+      "chatbot-ou-agente-de-ia-whatsapp",
+      "como-treinar-ia-atendimento-empresa"
+    ]
+  },
+  {
+    "id": "agenda",
+    "title": "Agenda e agendamentos",
+    "description": "Organize horários, serviços e disponibilidade sem criar conflitos.",
+    "slugs": [
+      "agendamento-automatico-whatsapp",
+      "como-evitar-conflitos-agendamento",
+      "agenda-para-salao-de-beleza"
+    ]
+  },
+  {
+    "id": "rotina",
+    "title": "Rotina e crescimento",
+    "description": "Identifique o que ocupa seu dia e descubra o que vale delegar.",
+    "slugs": [
+      "cuidar-do-cliente-ou-do-negocio",
+      "automacao-de-tarefas-repetitivas",
+      "como-melhorar-sua-produtividade"
+    ]
+  },
+  {
+    "id": "investimento",
+    "title": "Investimento e retorno",
+    "description": "Compare custos, simule o investimento e entenda o modelo da Techway.",
+    "slugs": [
+      "quanto-custa-automatizar-atendimento",
+      "calculadora-retorno-automacao",
+      "modelo-de-preco-techway"
+    ]
+  }
+]
