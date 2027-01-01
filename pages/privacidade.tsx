@@ -2,6 +2,7 @@ import Head from 'next/head'
 import { Shield, Database, Eye, Lock } from 'lucide-react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
+import { AnalyticsPreferencesButton } from '../components/AnalyticsConsent'
 import WhatsAppLink from '../components/WhatsAppLink'
 import { absoluteUrl } from '../lib/seo'
 
@@ -50,8 +51,12 @@ const PoliticaDePrivacidade: React.FC = (): JSX.Element => {
                 Coletamos apenas os dados necessários para fornecer e melhorar nossos serviços. Isso pode incluir informações de contato, dados de uso do serviço e informações fornecidas voluntariamente por você.
               </p>
               <p className="text-center mb-4">
-                Utilizamos tecnologias como cookies para melhorar sua experiência de navegação e coletar dados de uso anônimos. Você pode controlar o uso de cookies através das configurações do seu navegador.
+                O site utiliza armazenamento local para lembrar sua escolha sobre cookies de análise por até 180 dias. Com sua permissão, o Google Analytics 4 recebe informações de audiência, como páginas visitadas, origem de tráfego reconhecida, sessões, métricas de engajamento e cliques nos nossos links de WhatsApp. O serviço utiliza identificadores próprios de medição, cookies de análise com duração configurada de até 90 dias e informações técnicas do navegador e da conexão. Não usamos esses dados para personalização de anúncios e não enviamos ao Analytics o número, texto das mensagens ou conteúdo das conversas no WhatsApp.
               </p>
+              <p className="text-center mb-4">
+                O Analytics só é carregado após sua aceitação. Recusar não limita o uso do site. Você pode mudar sua decisão a qualquer momento em Preferências de cookies no rodapé. A revogação interrompe novas medições neste navegador e remove os cookies de análise da Techway, sem apagar dados já enviados ao Google. Saiba mais sobre o <a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer" className="underline">tratamento de dados pelo Google</a>.
+              </p>
+              <div className="text-center mb-4"><AnalyticsPreferencesButton className="tw-analytics-preferences" /></div>
               <p className="text-center">
                 Não coletamos dados sensíveis sem seu consentimento explícito e sempre informaremos o motivo da coleta.
               </p>
@@ -69,7 +74,7 @@ const PoliticaDePrivacidade: React.FC = (): JSX.Element => {
                 Seus dados podem ser usados para personalizar sua experiência, realizar análises internas e desenvolver novos produtos ou recursos.
               </p>
               <p className="text-center">
-                Não vendemos seus dados pessoais a terceiros. Compartilhamos dados apenas quando necessário para a prestação de serviços ou quando exigido por lei.
+                Não vendemos seus dados pessoais a terceiros. Compartilhamos dados com prestadores de serviços, incluindo o Google para a medição de audiência quando você autoriza, e quando exigido por lei.
               </p>
             </div>
 
